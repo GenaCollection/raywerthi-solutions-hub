@@ -3,7 +3,9 @@ import type { LocalizedText } from './products/types';
 import terrea700sPool from '@/assets/products/warema/terrea-700s-pool.jpg';
 import pereaP70Lakeside from '@/assets/products/warema/perea-p70-lakeside.jpg';
 import hellaInnenrolloLoft from '@/assets/products/hella/hella-innenrollo-loft.jpg';
-import terreaK60Night from '@/assets/products/warema/terrea-k60-led-night.jpg';
+import sg2360Seaside from '@/assets/products/silentgliss/sg2360-seaside.jpg';
+import lamaxaL70Hero from '@/assets/products/warema/lamaxa-l70-hero.webp';
+import terrea530Exterior from '@/assets/products/warema/terrea-530-exterior.jpg';
 
 import terrea530Lifestyle from '@/assets/products/warema/terrea-530-lifestyle.jpg';
 import climaraW10Conference from '@/assets/products/warema/climara-w10a-conference.jpg';
@@ -39,12 +41,25 @@ export interface HeroSlide {
   src: string;
   caption: string;
   alt: LocalizedText;
+  /** Focal point: the hero window is close to square on desktop and wide on phones. */
+  position: string;
 }
 
 export const heroSlides: HeroSlide[] = [
   {
+    src: pereaGallery,
+    caption: 'WAREMA Perea',
+    position: '22% 50%',
+    alt: {
+      ru: 'Светлая терраса с перголой WAREMA Perea и видом на горы',
+      hy: 'Լուսավոր տեռաս WAREMA Perea պերգոլայով և լեռների տեսարանով',
+      en: 'Sunlit terrace with a WAREMA Perea pergola and a mountain view',
+    },
+  },
+  {
     src: terrea700sPool,
     caption: 'WAREMA Terrea 700S',
+    position: '60% 50%',
     alt: {
       ru: 'Современный дом у бассейна с маркизой WAREMA Terrea над террасой',
       hy: 'Ժամանակակից տուն լողավազանի մոտ՝ WAREMA Terrea մարկիզայով տեռասի վրա',
@@ -52,30 +67,23 @@ export const heroSlides: HeroSlide[] = [
     },
   },
   {
-    src: pereaP70Lakeside,
-    caption: 'WAREMA Perea P70',
+    src: sg2360Seaside,
+    caption: 'Silent Gliss 2360',
+    position: '30% 50%',
     alt: {
-      ru: 'Пергола-маркиза WAREMA Perea на террасе у озера',
-      hy: 'WAREMA Perea պերգոլա-մարկիզա լճի ափին գտնվող տեռասում',
-      en: 'WAREMA Perea pergola awning on a lakeside terrace',
+      ru: 'Светлая гостиная у моря с римскими шторами Silent Gliss',
+      hy: 'Լուսավոր հյուրասենյակ ծովի ափին՝ Silent Gliss հռոմեական վարագույրներով',
+      en: 'Bright seaside living room with Silent Gliss Roman blinds',
     },
   },
   {
     src: hellaInnenrolloLoft,
     caption: 'HELLA Innenrollo',
+    position: '50% 50%',
     alt: {
       ru: 'Светлая гостиная с рулонными шторами HELLA',
       hy: 'Լուսավոր հյուրասենյակ HELLA ռուլոնային վարագույրներով',
       en: 'Bright living room with HELLA roller blinds',
-    },
-  },
-  {
-    src: terreaK60Night,
-    caption: 'WAREMA Terrea K60 LED',
-    alt: {
-      ru: 'Вечерняя терраса с LED-подсветкой маркизы WAREMA Terrea K60',
-      hy: 'Երեկոյան տեռաս WAREMA Terrea K60 մարկիզայի LED լուսավորությամբ',
-      en: 'Evening terrace lit by the LED lighting of a WAREMA Terrea K60 awning',
     },
   },
 ];
@@ -171,21 +179,20 @@ export const inspiration: InspirationItem[] = [
   { src: terreaK60Lifestyle, caption: 'WAREMA Terrea K60' },
   { src: hellaInnenrolloOffice, caption: 'HELLA Innenrollo' },
   { src: climaraW7Exterior, caption: 'WAREMA Climara W7' },
-  { src: pereaGallery, caption: 'WAREMA Perea' },
 ];
 
 export const pageHeroes = {
-  solutions: pereaGallery,
+  solutions: pereaP70Lakeside,
   services: climaraW7Exterior,
   about: lamaxaL70StoneHouse,
-  portfolio: terrea700sDeck,
+  portfolio: lamaxaL70Hero,
   contacts: hellaPlisseeSkylight,
 };
 
 // Stand-ins until real project photos arrive; order matches `portfolio.projects` in translations.
 export const portfolioIllustrations = [
   raffstorenHero,
-  terrea700sDeck,
+  terrea530Exterior,
   raffstorenTopmounted,
   rollladenFrontmounted,
   sg6840Lifestyle,

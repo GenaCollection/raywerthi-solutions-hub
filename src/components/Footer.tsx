@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Mail, MapPin, MessageCircle, Phone, Send } from 'lucide-react';
 import { useLanguage } from '@/i18n/LanguageContext';
-import logoLight from '@/assets/raywerthi-mark-light.png';
+import Logo from './Logo';
 
 const brandLinks = [
   { name: 'HELLA', slug: 'hella' },
@@ -42,9 +42,11 @@ const Footer: React.FC<FooterProps> = ({ showCta = true }) => {
           </div>
         )}
 
-        <div className={`grid gap-12 pb-14 md:grid-cols-2 lg:grid-cols-12 ${showCta ? 'pt-14' : 'border-t border-white/10 pt-16'}`}>
+        <div
+          className={`grid gap-12 pb-14 md:grid-cols-2 lg:grid-cols-12 ${showCta ? 'pt-14' : 'border-t border-white/10 pt-16'}`}
+        >
           <div className="lg:col-span-4">
-            <img src={logoLight} alt="RayWerThi" loading="lazy" className="h-12 w-auto" />
+            <Logo tone="light" className="h-12" />
             <p className="mt-3 text-[0.625rem] uppercase tracking-[0.3em] text-gold">Intelligent Shading Systems</p>
             <p className="mt-6 max-w-sm text-sm leading-relaxed text-ink-muted">{t('footer.description')}</p>
           </div>
@@ -54,7 +56,9 @@ const Footer: React.FC<FooterProps> = ({ showCta = true }) => {
             <ul className="mt-5 space-y-3">
               {navItems.map((item) => (
                 <li key={item.path}>
-                  <Link to={item.path} className={linkClass}>{item.label}</Link>
+                  <Link to={item.path} className={linkClass}>
+                    {item.label}
+                  </Link>
                 </li>
               ))}
             </ul>
@@ -65,7 +69,9 @@ const Footer: React.FC<FooterProps> = ({ showCta = true }) => {
             <ul className="mt-5 space-y-3">
               {brandLinks.map((brand) => (
                 <li key={brand.slug}>
-                  <Link to={`/solutions/${brand.slug}`} className={linkClass}>{brand.name}</Link>
+                  <Link to={`/solutions/${brand.slug}`} className={linkClass}>
+                    {brand.name}
+                  </Link>
                 </li>
               ))}
             </ul>
@@ -89,10 +95,20 @@ const Footer: React.FC<FooterProps> = ({ showCta = true }) => {
                 {t('contacts.country')}, {t('contacts.address')}
               </li>
               <li className="flex gap-4 pt-2">
-                <a href="https://wa.me/37491553822" target="_blank" rel="noopener noreferrer" className={`${linkClass} inline-flex items-center gap-2`}>
+                <a
+                  href="https://wa.me/37491553822"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={`${linkClass} inline-flex items-center gap-2`}
+                >
                   <MessageCircle size={14} strokeWidth={1.5} /> WhatsApp
                 </a>
-                <a href="https://t.me/+37491553822" target="_blank" rel="noopener noreferrer" className={`${linkClass} inline-flex items-center gap-2`}>
+                <a
+                  href="https://t.me/+37491553822"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={`${linkClass} inline-flex items-center gap-2`}
+                >
                   <Send size={14} strokeWidth={1.5} /> Telegram
                 </a>
               </li>

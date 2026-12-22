@@ -219,7 +219,11 @@ export const warema: BrandCatalog = {
           },
           specs: {
             ru: ['Ширина до 4500 мм, высота до 5000 мм', 'Площадь до 16 м²', 'Направляющие: рельсовые или тросовые'],
-            hy: ['Լայնությունը՝ մինչև 4500 մմ, բարձրությունը՝ մինչև 5000 մմ', 'Մակերեսը՝ մինչև 16 մ²', 'Ուղղորդում՝ ռելսային կամ ճոպանային'],
+            hy: [
+              'Լայնությունը՝ մինչև 4500 մմ, բարձրությունը՝ մինչև 5000 մմ',
+              'Մակերեսը՝ մինչև 16 մ²',
+              'Ուղղորդում՝ ռելսային կամ ճոպանային',
+            ],
             en: ['Width up to 4500 mm, height up to 5000 mm', 'Area up to 16 m²', 'Rail or cable guidance'],
           },
           image: raffstorenTopMounted,
@@ -235,9 +239,21 @@ export const warema: BrandCatalog = {
             en: 'A separate box mounted in front of the window — a versatile choice for both new construction and renovation, with an optional solar drive.',
           },
           specs: {
-            ru: ['Профили ламелей: с бортиком, плоский, Zetra (затемняющий)', 'Солнечный привод — без прокладки кабеля', 'Широкая палитра цветов короба'],
-            hy: ['Լամելների պրոֆիլներ՝ եզրագծված, հարթ, Zetra (խավարեցնող)', 'Արևային շարժիչ՝ առանց մալուխի անցկացման', 'Տուփի գույների լայն ընտրանի'],
-            en: ['Slat profiles: beaded, flat, or Zetra dim-out', 'Solar drive option — no cabling needed', 'Wide box colour palette'],
+            ru: [
+              'Профили ламелей: с бортиком, плоский, Zetra (затемняющий)',
+              'Солнечный привод — без прокладки кабеля',
+              'Широкая палитра цветов короба',
+            ],
+            hy: [
+              'Լամելների պրոֆիլներ՝ եզրագծված, հարթ, Zetra (խավարեցնող)',
+              'Արևային շարժիչ՝ առանց մալուխի անցկացման',
+              'Տուփի գույների լայն ընտրանի',
+            ],
+            en: [
+              'Slat profiles: beaded, flat, or Zetra dim-out',
+              'Solar drive option — no cabling needed',
+              'Wide box colour palette',
+            ],
           },
           image: raffstorenFrontMounted,
           gallery: [raffstorenFrontMountedB, raffstorenFrontMountedC],
@@ -252,9 +268,21 @@ export const warema: BrandCatalog = {
             en: 'Designed for integration into insulated (ETICS) and rendered façades — the blind becomes part of the façade rather than an add-on.',
           },
           specs: {
-            ru: ['Направляющие: рельсовые или тросовые', 'Подходит для новых фасадов и реновации', 'Скрытый монтаж в теплоизоляционный слой'],
-            hy: ['Ուղղորդում՝ ռելսային կամ ճոպանային', 'Հարմար է նոր ճակատների և վերանորոգման համար', 'Թաքնված տեղադրում ջերմամեկուսիչ շերտում'],
-            en: ['Rail or cable guidance', 'Suitable for new façades and renovation', 'Concealed installation within the insulation layer'],
+            ru: [
+              'Направляющие: рельсовые или тросовые',
+              'Подходит для новых фасадов и реновации',
+              'Скрытый монтаж в теплоизоляционный слой',
+            ],
+            hy: [
+              'Ուղղորդում՝ ռելսային կամ ճոպանային',
+              'Հարմար է նոր ճակատների և վերանորոգման համար',
+              'Թաքնված տեղադրում ջերմամեկուսիչ շերտում',
+            ],
+            en: [
+              'Rail or cable guidance',
+              'Suitable for new façades and renovation',
+              'Concealed installation within the insulation layer',
+            ],
           },
           image: raffstorenWindowSystem,
           gallery: [raffstorenWindowSystemB, raffstorenWindowSystemC],
@@ -269,9 +297,21 @@ export const warema: BrandCatalog = {
             en: 'Uses the existing niche (shaft) above the window — a discreet renovation solution that leaves the façade untouched.',
           },
           specs: {
-            ru: ['Для существующих проёмов с нишей', 'Не требует изменения фасада', 'Мотор со встроенными концевыми выключателями'],
-            hy: ['Խորշով առկա բացվածքների համար', 'Ճակատի փոփոխություն չի պահանջում', 'Շարժիչը՝ ներկառուցված վերջնային անջատիչներով'],
-            en: ['For existing openings with a niche', 'No façade modification required', 'Motor with integrated limit switches'],
+            ru: [
+              'Для существующих проёмов с нишей',
+              'Не требует изменения фасада',
+              'Мотор со встроенными концевыми выключателями',
+            ],
+            hy: [
+              'Խորշով առկա բացվածքների համար',
+              'Ճակատի փոփոխություն չի պահանջում',
+              'Շարժիչը՝ ներկառուցված վերջնային անջատիչներով',
+            ],
+            en: [
+              'For existing openings with a niche',
+              'No façade modification required',
+              'Motor with integrated limit switches',
+            ],
           },
           image: raffstorenShaft,
           gallery: [raffstorenShaftB],
@@ -286,9 +326,21 @@ export const warema: BrandCatalog = {
             en: 'A versatile system with cable or rail guidance — suited to window reveals, rear-ventilated façades, transom-and-mullion structures and conservatories.',
           },
           specs: {
-            ru: ['Максимум 5000×5000 мм (25 м²)', 'Тросовая (изящная) или рельсовая (ветростойкая) направляющая', 'Опциональная защитная накрывающая планка'],
-            hy: ['Առավելագույնը 5000×5000 մմ (25 մ²)', 'Ճոպանային (նրբագեղ) կամ ռելսային (քամակայուն) ուղղորդում', 'Հավելյալ պաշտպանիչ ծածկող պլանկա'],
-            en: ['Max 5000×5000 mm (25 m²)', 'Cable (slender) or rail (wind-stable) guidance', 'Optional protective cover panel'],
+            ru: [
+              'Максимум 5000×5000 мм (25 м²)',
+              'Тросовая (изящная) или рельсовая (ветростойкая) направляющая',
+              'Опциональная защитная накрывающая планка',
+            ],
+            hy: [
+              'Առավելագույնը 5000×5000 մմ (25 մ²)',
+              'Ճոպանային (նրբագեղ) կամ ռելսային (քամակայուն) ուղղորդում',
+              'Հավելյալ պաշտպանիչ ծածկող պլանկա',
+            ],
+            en: [
+              'Max 5000×5000 mm (25 m²)',
+              'Cable (slender) or rail (wind-stable) guidance',
+              'Optional protective cover panel',
+            ],
           },
           image: raffstorenBasicHero,
           gallery: [raffstorenBasicB],
@@ -300,12 +352,24 @@ export const warema: BrandCatalog = {
           description: {
             ru: 'Изготавливается по индивидуальным размерам для скатных, треугольных окон и проёмов с наклонным подоконником — угол наклона ламелей регулируется независимо от формы проёма.',
             hy: 'Արտադրվում է անհատական չափերով՝ թեք, եռանկյունաձև պատուհանների և թեք լուսամուտամարգի բացվածքների համար՝ լամելների թեքության անկյունը կարգավորվում է անկախ բացվածքի ձևից։',
-            en: 'Made to measure for sloping gable, triangular windows and openings with a sloping sill — the slat angle adjusts independently of the opening\'s shape.',
+            en: "Made to measure for sloping gable, triangular windows and openings with a sloping sill — the slat angle adjusts independently of the opening's shape.",
           },
           specs: {
-            ru: ['Наклон от 5° до 52°', 'Максимум 4960×4000 мм (20 м²)', 'Сочетается с обычными жалюзи на одном фасаде'],
-            hy: ['Թեքությունը՝ 5°-ից 52°', 'Առավելագույնը 4960×4000 մմ (20 մ²)', 'Համադրվում է սովորական ժալյուզիների հետ նույն ճակատին'],
-            en: ['Inclination 5° to 52°', 'Max 4960×4000 mm (20 m²)', 'Combinable with standard blinds on the same façade'],
+            ru: [
+              'Наклон от 5° до 52°',
+              'Максимум 4960×4000 мм (20 м²)',
+              'Сочетается с обычными жалюзи на одном фасаде',
+            ],
+            hy: [
+              'Թեքությունը՝ 5°-ից 52°',
+              'Առավելագույնը 4960×4000 մմ (20 մ²)',
+              'Համադրվում է սովորական ժալյուզիների հետ նույն ճակատին',
+            ],
+            en: [
+              'Inclination 5° to 52°',
+              'Max 4960×4000 mm (20 m²)',
+              'Combinable with standard blinds on the same façade',
+            ],
           },
           image: raffstorenAsymHero,
           gallery: [raffstorenAsymB],
@@ -320,9 +384,21 @@ export const warema: BrandCatalog = {
             en: 'The cover panel is carried on the guide rails themselves — fixing goes only through the guide-rail brackets, without a separate cover-panel fixing to the building.',
           },
           specs: {
-            ru: ['Максимум 4500×5000 мм (13 м²)', 'Не требует отдельного крепления короба к фасаду', 'Для витражных фасадов и зимних садов'],
-            hy: ['Առավելագույնը 4500×5000 մմ (13 մ²)', 'Չի պահանջում տուփի առանձին ամրացում ճակատին', 'Վիտրաժային ճակատների և ձմեռային այգիների համար'],
-            en: ['Max 4500×5000 mm (13 m²)', 'No separate cover-panel fixing to the façade required', 'For transom-and-mullion façades and conservatories'],
+            ru: [
+              'Максимум 4500×5000 мм (13 м²)',
+              'Не требует отдельного крепления короба к фасаду',
+              'Для витражных фасадов и зимних садов',
+            ],
+            hy: [
+              'Առավելագույնը 4500×5000 մմ (13 մ²)',
+              'Չի պահանջում տուփի առանձին ամրացում ճակատին',
+              'Վիտրաժային ճակատների և ձմեռային այգիների համար',
+            ],
+            en: [
+              'Max 4500×5000 mm (13 m²)',
+              'No separate cover-panel fixing to the façade required',
+              'For transom-and-mullion façades and conservatories',
+            ],
           },
           image: raffstorenSelfSupportHero,
           gallery: [raffstorenSelfSupportB],
@@ -350,8 +426,16 @@ export const warema: BrandCatalog = {
           },
           specs: {
             ru: ['Единый узел с оконным блоком', 'Компактный короб над проёмом', 'Мотор, ручной или солнечный привод'],
-            hy: ['Միասնական հանգույց՝ պատուհանի բլոկի հետ', 'Կոմպակտ տուփ բացվածքի վերևում', 'Շարժիչային, ձեռքի կամ արևային շարժիչ'],
-            en: ['Single unit with the window frame', 'Compact box above the opening', 'Motorised, manual or solar drive'],
+            hy: [
+              'Միասնական հանգույց՝ պատուհանի բլոկի հետ',
+              'Կոմպակտ տուփ բացվածքի վերևում',
+              'Շարժիչային, ձեռքի կամ արևային շարժիչ',
+            ],
+            en: [
+              'Single unit with the window frame',
+              'Compact box above the opening',
+              'Motorised, manual or solar drive',
+            ],
           },
           image: rollladenTopMounted,
           gallery: [rollladenTopMountedB],
@@ -366,9 +450,21 @@ export const warema: BrandCatalog = {
             en: 'A separate box on the façade — three box constructions available, including versions with an integrated insect screen.',
           },
           specs: {
-            ru: ['Формы короба: прямоугольный, полукруглый, квадратный', 'Максимум 3500×3500 мм (до 10 м²)', 'Опция: интегрированная москитная сетка'],
-            hy: ['Տուփի ձևեր՝ ուղղանկյուն, կիսակլոր, քառակուսի', 'Առավելագույնը 3500×3500 մմ (մինչև 10 մ²)', 'Հավելյալ՝ ներկառուցված մոծակների ցանց'],
-            en: ['Box shapes: rectangular, half-round, square', 'Max 3500×3500 mm (up to 10 m²)', 'Option: integrated insect screen'],
+            ru: [
+              'Формы короба: прямоугольный, полукруглый, квадратный',
+              'Максимум 3500×3500 мм (до 10 м²)',
+              'Опция: интегрированная москитная сетка',
+            ],
+            hy: [
+              'Տուփի ձևեր՝ ուղղանկյուն, կիսակլոր, քառակուսի',
+              'Առավելագույնը 3500×3500 մմ (մինչև 10 մ²)',
+              'Հավելյալ՝ ներկառուցված մոծակների ցանց',
+            ],
+            en: [
+              'Box shapes: rectangular, half-round, square',
+              'Max 3500×3500 mm (up to 10 m²)',
+              'Option: integrated insect screen',
+            ],
           },
           image: rollladenFrontMounted,
           gallery: [rollladenFrontMountedB],
@@ -383,9 +479,21 @@ export const warema: BrandCatalog = {
             en: 'Uses an existing installation shaft — independent of the window type, ideal for renovation projects.',
           },
           specs: {
-            ru: ['Не зависит от типа и производителя окна', 'Быстрая установка без демонтажа окна', 'Совместим с системой WMS'],
-            hy: ['Կախված չէ պատուհանի տեսակից և արտադրողից', 'Արագ տեղադրում առանց պատուհանը ապամոնտաժելու', 'Համատեղելի է WMS համակարգի հետ'],
-            en: ['Independent of window type or manufacturer', 'Fast installation without removing the window', 'Compatible with the WMS control system'],
+            ru: [
+              'Не зависит от типа и производителя окна',
+              'Быстрая установка без демонтажа окна',
+              'Совместим с системой WMS',
+            ],
+            hy: [
+              'Կախված չէ պատուհանի տեսակից և արտադրողից',
+              'Արագ տեղադրում առանց պատուհանը ապամոնտաժելու',
+              'Համատեղելի է WMS համակարգի հետ',
+            ],
+            en: [
+              'Independent of window type or manufacturer',
+              'Fast installation without removing the window',
+              'Compatible with the WMS control system',
+            ],
           },
           image: rollladenShaft,
           gallery: [rollladenShaftB, rollladenShaftC],
@@ -400,8 +508,16 @@ export const warema: BrandCatalog = {
             en: 'The motor is powered by a solar panel with an integrated battery — installation without running mains cabling.',
           },
           specs: {
-            ru: ['Автономное питание от солнца', 'Не требует силовой проводки', 'Управление радиопультом или приложением'],
-            hy: ['Ինքնավար սնուցում արևից', 'Չի պահանջում էլեկտրական մալուխային անցկացում', 'Կառավարում ռադիոկառավարիչով կամ հավելվածով'],
+            ru: [
+              'Автономное питание от солнца',
+              'Не требует силовой проводки',
+              'Управление радиопультом или приложением',
+            ],
+            hy: [
+              'Ինքնավար սնուցում արևից',
+              'Չի պահանջում էլեկտրական մալուխային անցկացում',
+              'Կառավարում ռադիոկառավարիչով կամ հավելվածով',
+            ],
             en: ['Self-sufficient solar power', 'No mains wiring required', 'Controlled via radio remote or app'],
           },
           image: rollladenFrontMounted,
@@ -416,7 +532,7 @@ export const warema: BrandCatalog = {
       intro: {
         ru: 'Флагманская линейка WAREMA — кассетные модели (полностью закрывают ткань и механизм) и складные с открытым или полуоткрытым рычагом, включая версию для встраивания в готовую нишу. Модели одного дизайна в разных размерах (550/580 и K50/K70) объединены в одну карточку с переключателем. Свыше 200 вариантов ткани и 200 цветов каркаса, автоматическое втягивание при ветре и дожде.',
         hy: 'WAREMA-ի հիմնական գիծը՝ կասետային մոդելներ (ամբողջությամբ ծածկում են գործվածքն ու մեխանիզմը) և ծալովի՝ բաց կամ կիսաբաց թևով, այդ թվում՝ պատրաստի խորշում տեղադրվող տարբերակ։ Նույն դիզայնի, բայց տարբեր չափի մոդելները (550/580 և K50/K70) միավորված են մեկ քարտում անջատիչով։ 200-ից ավել գործվածքի և 200 գույնի կարկասի ընտրանի, ինքնաշխատ ետ քաշում քամու և անձրևի ժամանակ։',
-        en: 'WAREMA\'s flagship range — cassette models that fully enclose the fabric and mechanism, and folding-arm models in open or semi-open form, including a version built into an existing shaft. Models sharing the same design at different sizes (550/580 and K50/K70) are combined into a single card with a size switcher. 200+ fabric designs and 200+ frame colours, with automatic retraction in wind or rain.',
+        en: "WAREMA's flagship range — cassette models that fully enclose the fabric and mechanism, and folding-arm models in open or semi-open form, including a version built into an existing shaft. Models sharing the same design at different sizes (550/580 and K50/K70) are combined into a single card with a size switcher. 200+ fabric designs and 200+ frame colours, with automatic retraction in wind or rain.",
       },
       models: [
         {
@@ -428,9 +544,21 @@ export const warema: BrandCatalog = {
             en: 'The most slender cassette in the range — a flat profile for small balconies and patios, installable in both protected and exposed positions.',
           },
           specs: {
-            ru: ['Максимум 4500×2500 мм (11,25 м²)', 'Плоская изящная кассета', 'Подходит для незащищённых мест монтажа'],
-            hy: ['Առավելագույնը 4500×2500 մմ (11,25 մ²)', 'Հարթ, նրբագեղ կասետա', 'Հարմար է անպաշտպան տեղադրման վայրերի համար'],
-            en: ['Max 4500×2500 mm (11.25 m²)', 'Flat, slender cassette', 'Suitable for unprotected installation positions'],
+            ru: [
+              'Максимум 4500×2500 мм (11,25 м²)',
+              'Плоская изящная кассета',
+              'Подходит для незащищённых мест монтажа',
+            ],
+            hy: [
+              'Առավելագույնը 4500×2500 մմ (11,25 մ²)',
+              'Հարթ, նրբագեղ կասետա',
+              'Հարմար է անպաշտպան տեղադրման վայրերի համար',
+            ],
+            en: [
+              'Max 4500×2500 mm (11.25 m²)',
+              'Flat, slender cassette',
+              'Suitable for unprotected installation positions',
+            ],
           },
           sizeVariants: [
             {
@@ -441,9 +569,21 @@ export const warema: BrandCatalog = {
                 en: 'The most slender cassette in the range — a flat profile for small balconies and patios, installable in both protected and exposed positions.',
               },
               specs: {
-                ru: ['Максимум 4500×2500 мм (11,25 м²)', 'Плоская изящная кассета', 'Подходит для незащищённых мест монтажа'],
-                hy: ['Առավելագույնը 4500×2500 մմ (11,25 մ²)', 'Հարթ, նրբագեղ կասետա', 'Հարմար է անպաշտպան տեղադրման վայրերի համար'],
-                en: ['Max 4500×2500 mm (11.25 m²)', 'Flat, slender cassette', 'Suitable for unprotected installation positions'],
+                ru: [
+                  'Максимум 4500×2500 мм (11,25 м²)',
+                  'Плоская изящная кассета',
+                  'Подходит для незащищённых мест монтажа',
+                ],
+                hy: [
+                  'Առավելագույնը 4500×2500 մմ (11,25 մ²)',
+                  'Հարթ, նրբագեղ կասետա',
+                  'Հարմար է անպաշտպան տեղադրման վայրերի համար',
+                ],
+                en: [
+                  'Max 4500×2500 mm (11.25 m²)',
+                  'Flat, slender cassette',
+                  'Suitable for unprotected installation positions',
+                ],
               },
               sourceUrl: 'https://www.warema.com/en/awnings/cassette-awning-terrea-550/',
             },
@@ -455,8 +595,16 @@ export const warema: BrandCatalog = {
                 en: 'The maximum-size version of the same family — a compact oval cassette for medium-sized patios, with an optional retractable valance blind protecting against low sun on south-west-facing terraces.',
               },
               specs: {
-                ru: ['Максимум 5500×3000 мм (16,5 м²)', 'Овальная закрытая кассета', 'Опциональная выдвижная планка от низкого солнца'],
-                hy: ['Առավելագույնը 5500×3000 մմ (16,5 մ²)', 'Օվալաձև փակ կասետա', 'Հավելյալ դուրս եկող պլանկա ցածր արևից'],
+                ru: [
+                  'Максимум 5500×3000 мм (16,5 м²)',
+                  'Овальная закрытая кассета',
+                  'Опциональная выдвижная планка от низкого солнца',
+                ],
+                hy: [
+                  'Առավելագույնը 5500×3000 մմ (16,5 մ²)',
+                  'Օվալաձև փակ կասետա',
+                  'Հավելյալ դուրս եկող պլանկա ցածր արևից',
+                ],
                 en: ['Max 5500×3000 mm (16.5 m²)', 'Enclosed oval cassette', 'Optional retractable low-sun valance'],
               },
               sourceUrl: 'https://www.warema.com/en/awnings/cassette-awning-terrea-580/',
@@ -484,9 +632,21 @@ export const warema: BrandCatalog = {
             en: 'A cubic cassette with a minimal gap to the wall and ceiling — a discreet installation for small and medium balconies and patios, matching modern façades.',
           },
           specs: {
-            ru: ['Максимум 5000×3000 мм (15 м²)', 'Кубический дизайн, малый вылет короба', 'Линейка Cubic Line — сочетается с Climara W10/W20'],
-            hy: ['Առավելագույնը 5000×3000 մմ (15 մ²)', 'Խորանարդաձև դիզայն, տուփի փոքր հեռացում', 'Cubic Line գիծ — համադրվում է Climara W10/W20-ի հետ'],
-            en: ['Max 5000×3000 mm (15 m²)', 'Cubic design, minimal box projection', 'Cubic Line range — pairs with Climara W10/W20'],
+            ru: [
+              'Максимум 5000×3000 мм (15 м²)',
+              'Кубический дизайн, малый вылет короба',
+              'Линейка Cubic Line — сочетается с Climara W10/W20',
+            ],
+            hy: [
+              'Առավելագույնը 5000×3000 մմ (15 մ²)',
+              'Խորանարդաձև դիզայն, տուփի փոքր հեռացում',
+              'Cubic Line գիծ — համադրվում է Climara W10/W20-ի հետ',
+            ],
+            en: [
+              'Max 5000×3000 mm (15 m²)',
+              'Cubic design, minimal box projection',
+              'Cubic Line range — pairs with Climara W10/W20',
+            ],
           },
           sizeVariants: [
             {
@@ -497,9 +657,21 @@ export const warema: BrandCatalog = {
                 en: 'A cubic cassette with a minimal gap to the wall and ceiling — a discreet installation for small and medium balconies and patios, matching modern façades.',
               },
               specs: {
-                ru: ['Максимум 5000×3000 мм (15 м²)', 'Кубический дизайн, малый вылет короба', 'Линейка Cubic Line — сочетается с Climara W10/W20'],
-                hy: ['Առավելագույնը 5000×3000 մմ (15 մ²)', 'Խորանարդաձև դիզայն, տուփի փոքր հեռացում', 'Cubic Line գիծ — համադրվում է Climara W10/W20-ի հետ'],
-                en: ['Max 5000×3000 mm (15 m²)', 'Cubic design, minimal box projection', 'Cubic Line range — pairs with Climara W10/W20'],
+                ru: [
+                  'Максимум 5000×3000 мм (15 м²)',
+                  'Кубический дизайн, малый вылет короба',
+                  'Линейка Cubic Line — сочетается с Climara W10/W20',
+                ],
+                hy: [
+                  'Առավելագույնը 5000×3000 մմ (15 մ²)',
+                  'Խորանարդաձև դիզայն, տուփի փոքր հեռացում',
+                  'Cubic Line գիծ — համադրվում է Climara W10/W20-ի հետ',
+                ],
+                en: [
+                  'Max 5000×3000 mm (15 m²)',
+                  'Cubic design, minimal box projection',
+                  'Cubic Line range — pairs with Climara W10/W20',
+                ],
               },
               sourceUrl: 'https://www.warema.com/en/awnings/cassette-awning-terrea-k50/',
             },
@@ -511,9 +683,21 @@ export const warema: BrandCatalog = {
                 en: 'The maximum-size version of the same cubic design — for large areas, with clean, straight lines for contemporary architecture and a wide range of optional extras.',
               },
               specs: {
-                ru: ['Максимум 7000×4000 мм (24,5 м²)', 'Кубический дизайн, чёткие линии', 'Линейка Cubic Line — сочетается с Climara W10/W20'],
-                hy: ['Առավելագույնը 7000×4000 մմ (24,5 մ²)', 'Խորանարդաձև դիզայն, հստակ գծեր', 'Cubic Line գիծ — համադրվում է Climara W10/W20-ի հետ'],
-                en: ['Max 7000×4000 mm (24.5 m²)', 'Cubic design, clean lines', 'Cubic Line range — pairs with Climara W10/W20'],
+                ru: [
+                  'Максимум 7000×4000 мм (24,5 м²)',
+                  'Кубический дизайн, чёткие линии',
+                  'Линейка Cubic Line — сочетается с Climara W10/W20',
+                ],
+                hy: [
+                  'Առավելագույնը 7000×4000 մմ (24,5 մ²)',
+                  'Խորանարդաձև դիզայն, հստակ գծեր',
+                  'Cubic Line գիծ — համադրվում է Climara W10/W20-ի հետ',
+                ],
+                en: [
+                  'Max 7000×4000 mm (24.5 m²)',
+                  'Cubic design, clean lines',
+                  'Cubic Line range — pairs with Climara W10/W20',
+                ],
               },
               sourceUrl: 'https://www.warema.com/en/awnings/cassette-awning-terrea-k70/',
             },
@@ -541,9 +725,21 @@ export const warema: BrandCatalog = {
             en: 'A designer model that combines rounded and cubic forms — winner of the Best of Design Award 2024 and the iF Design Award 2025, with built-in dimmable LED strip lighting.',
           },
           specs: {
-            ru: ['Максимум 6000×3500 мм (19,25 м²)', 'Диммируемая LED-подсветка под кассетой или скрытая', 'Best of Design Award 2024, iF Design Award 2025'],
-            hy: ['Առավելագույնը 6000×3500 մմ (19,25 մ²)', 'Մարվող LED լուսավորություն կասետայի տակ կամ թաքնված', 'Best of Design Award 2024, iF Design Award 2025'],
-            en: ['Max 6000×3500 mm (19.25 m²)', 'Dimmable LED lighting under the cassette or concealed', 'Best of Design Award 2024, iF Design Award 2025'],
+            ru: [
+              'Максимум 6000×3500 мм (19,25 м²)',
+              'Диммируемая LED-подсветка под кассетой или скрытая',
+              'Best of Design Award 2024, iF Design Award 2025',
+            ],
+            hy: [
+              'Առավելագույնը 6000×3500 մմ (19,25 մ²)',
+              'Մարվող LED լուսավորություն կասետայի տակ կամ թաքնված',
+              'Best of Design Award 2024, iF Design Award 2025',
+            ],
+            en: [
+              'Max 6000×3500 mm (19.25 m²)',
+              'Dimmable LED lighting under the cassette or concealed',
+              'Best of Design Award 2024, iF Design Award 2025',
+            ],
           },
           image: terreaK55Hero,
           gallery: [
@@ -568,9 +764,21 @@ export const warema: BrandCatalog = {
             en: 'A large oval cassette for spacious balconies and patios — a retractable valance blind eliminates glare from low sun and adds privacy.',
           },
           specs: {
-            ru: ['Максимум 7000×4000 мм (28 м²)', 'Выдвижная планка-жалюзи от бликов', 'Овальная кассета, разнообразие решений под любую террасу'],
-            hy: ['Առավելագույնը 7000×4000 մմ (28 մ²)', 'Դուրս եկող ժալյուզի-պլանկա փայլից', 'Օվալաձև կասետա, բազմազան լուծումներ ցանկացած պատշգամբի համար'],
-            en: ['Max 7000×4000 mm (28 m²)', 'Retractable valance blind against glare', 'Oval cassette, versatile for almost any patio'],
+            ru: [
+              'Максимум 7000×4000 мм (28 м²)',
+              'Выдвижная планка-жалюзи от бликов',
+              'Овальная кассета, разнообразие решений под любую террасу',
+            ],
+            hy: [
+              'Առավելագույնը 7000×4000 մմ (28 մ²)',
+              'Դուրս եկող ժալյուզի-պլանկա փայլից',
+              'Օվալաձև կասետա, բազմազան լուծումներ ցանկացած պատշգամբի համար',
+            ],
+            en: [
+              'Max 7000×4000 mm (28 m²)',
+              'Retractable valance blind against glare',
+              'Oval cassette, versatile for almost any patio',
+            ],
           },
           image: terreaK60Hero,
           gallery: [terreaK60B, terreaK60Lifestyle, terreaK60Underside, terreaK60LedNight, terreaK60FabricPrint],
@@ -585,12 +793,27 @@ export const warema: BrandCatalog = {
             en: 'A folding-arm awning with a protective rain hood on top — the fabric and arms are shielded by the hood, and the All Weather fabric tolerates light rain. An LB variant is available for a large projection at a narrow width.',
           },
           specs: {
-            ru: ['Максимум 7000×4000 мм (28 м²)', 'Встроенный дождевой козырёк', 'Ткань All Weather — защита от лёгкого дождя'],
-            hy: ['Առավելագույնը 7000×4000 մմ (28 մ²)', 'Ներկառուցված անձրևապաշտպան վահան', 'All Weather գործվածք — պաշտպանություն թեթև անձրևից'],
+            ru: [
+              'Максимум 7000×4000 мм (28 м²)',
+              'Встроенный дождевой козырёк',
+              'Ткань All Weather — защита от лёгкого дождя',
+            ],
+            hy: [
+              'Առավելագույնը 7000×4000 մմ (28 մ²)',
+              'Ներկառուցված անձրևապաշտպան վահան',
+              'All Weather գործվածք — պաշտպանություն թեթև անձրևից',
+            ],
             en: ['Max 7000×4000 mm (28 m²)', 'Integrated rain hood', 'All Weather fabric — light rain protection'],
           },
           image: terreaH60Hero,
-          gallery: [terreaH60B, terreaH60Render2, terreaH60ArmDetail, terreaH60Heater, terreaH60GableHouse, terreaH60Garden],
+          gallery: [
+            terreaH60B,
+            terreaH60Render2,
+            terreaH60ArmDetail,
+            terreaH60Heater,
+            terreaH60GableHouse,
+            terreaH60Garden,
+          ],
           bestseller: true,
           sourceUrl: 'https://www.warema.com/en/awnings/articulated-arm-awning-terrea-h60/',
         },
@@ -603,9 +826,21 @@ export const warema: BrandCatalog = {
             en: 'A functional, entry-level awning for protected installation positions — an optimal price-to-quality ratio, with an optional rain hood or an LB variant for narrow recesses.',
           },
           specs: {
-            ru: ['Максимум 6000×3500 мм (18 м²)', 'Оптимальное соотношение цены и качества', 'Версия LB для узких ниш с большим выносом'],
-            hy: ['Առավելագույնը 6000×3500 մմ (18 մ²)', 'Գնի և որակի օպտիմալ հարաբերակցություն', 'LB տարբերակ նեղ խորշերի համար մեծ դուրսբերմամբ'],
-            en: ['Max 6000×3500 mm (18 m²)', 'Optimal price-to-quality ratio', 'LB variant for narrow recesses with a large projection'],
+            ru: [
+              'Максимум 6000×3500 мм (18 м²)',
+              'Оптимальное соотношение цены и качества',
+              'Версия LB для узких ниш с большим выносом',
+            ],
+            hy: [
+              'Առավելագույնը 6000×3500 մմ (18 մ²)',
+              'Գնի և որակի օպտիմալ հարաբերակցություն',
+              'LB տարբերակ նեղ խորշերի համար մեծ դուրսբերմամբ',
+            ],
+            en: [
+              'Max 6000×3500 mm (18 m²)',
+              'Optimal price-to-quality ratio',
+              'LB variant for narrow recesses with a large projection',
+            ],
           },
           image: terrea530Hero,
           gallery: [terrea530B, terrea530Lifestyle, terrea530Exterior],
@@ -620,9 +855,21 @@ export const warema: BrandCatalog = {
             en: 'Integrates into an existing on-site shaft in the façade — when retracted, it disappears completely, freeing up the patio. Best suited to new construction and major façade renovation.',
           },
           specs: {
-            ru: ['Максимум 5960×3000 мм (17,88 м²)', 'Полностью скрывается в нише при сложении', 'Опциональная накрывающая планка на фасаде'],
-            hy: ['Առավելագույնը 5960×3000 մմ (17,88 մ²)', 'Ամբողջովին թաքնվում է խորշում ծալված վիճակում', 'Հավելյալ ծածկող պլանկա ճակատին'],
-            en: ['Max 5960×3000 mm (17.88 m²)', 'Disappears completely into the shaft when retracted', 'Optional front cover panel on the façade'],
+            ru: [
+              'Максимум 5960×3000 мм (17,88 м²)',
+              'Полностью скрывается в нише при сложении',
+              'Опциональная накрывающая планка на фасаде',
+            ],
+            hy: [
+              'Առավելագույնը 5960×3000 մմ (17,88 մ²)',
+              'Ամբողջովին թաքնվում է խորշում ծալված վիճակում',
+              'Հավելյալ ծածկող պլանկա ճակատին',
+            ],
+            en: [
+              'Max 5960×3000 mm (17.88 m²)',
+              'Disappears completely into the shaft when retracted',
+              'Optional front cover panel on the façade',
+            ],
           },
           image: terrea700sHero,
           gallery: [terrea700sB, terrea700sPool, terrea700sDeck],
@@ -638,7 +885,11 @@ export const warema: BrandCatalog = {
           },
           specs: {
             ru: ['Максимум 7000×4000 мм (28 м²)', 'Выдвижная планка-жалюзи от бликов', 'Версия LB для узких террас'],
-            hy: ['Առավելագույնը 7000×4000 մմ (28 մ²)', 'Դուրս եկող ժալյուզի-պլանկա փայլից', 'LB տարբերակ նեղ պատշգամբների համար'],
+            hy: [
+              'Առավելագույնը 7000×4000 մմ (28 մ²)',
+              'Դուրս եկող ժալյուզի-պլանկա փայլից',
+              'LB տարբերակ նեղ պատշգամբների համար',
+            ],
             en: ['Max 7000×4000 mm (28 m²)', 'Retractable valance blind against glare', 'LB variant for narrow patios'],
           },
           image: terreaG60Hero,
@@ -666,9 +917,21 @@ export const warema: BrandCatalog = {
             en: 'The most slender model in the range — a thin cubic profile with secudrive® technology tensioning the fabric in rails reinforced by a stiffening bar.',
           },
           specs: {
-            ru: ['Ширина до 6500 мм, глубина до 6000 мм', 'Площадь до 30 м²', 'Кубический профиль, технология secudrive®'],
-            hy: ['Լայնությունը՝ մինչև 6500 մմ, խորությունը՝ մինչև 6000 մմ', 'Մակերեսը՝ մինչև 30 մ²', 'Խորանարդաձև պրոֆիլ, secudrive® տեխնոլոգիա'],
-            en: ['Width up to 6500 mm, depth up to 6000 mm', 'Area up to 30 m²', 'Cubic profile, secudrive® technology'],
+            ru: [
+              'Ширина до 6500 мм, глубина до 6000 мм',
+              'Площадь до 30 м²',
+              'Кубический профиль, технология secudrive®',
+            ],
+            hy: [
+              'Լայնությունը՝ մինչև 6500 մմ, խորությունը՝ մինչև 6000 մմ',
+              'Մակերեսը՝ մինչև 30 մ²',
+              'Խորանարդաձև պրոֆիլ, secudrive® տեխնոլոգիա',
+            ],
+            en: [
+              'Width up to 6500 mm, depth up to 6000 mm',
+              'Area up to 30 m²',
+              'Cubic profile, secudrive® technology',
+            ],
           },
           image: pereaP20Hero,
           gallery: [pereaP20B],
@@ -684,7 +947,11 @@ export const warema: BrandCatalog = {
           },
           specs: {
             ru: ['Ширина до 6000 мм, глубина до 5000 мм', 'Площадь до 30 м²', 'Моторизованный привод'],
-            hy: ['Լայնությունը՝ մինչև 6000 մմ, խորությունը՝ մինչև 5000 մմ', 'Մակերեսը՝ մինչև 30 մ²', 'Մոտորացված մեկնարկ'],
+            hy: [
+              'Լայնությունը՝ մինչև 6000 մմ, խորությունը՝ մինչև 5000 մմ',
+              'Մակերեսը՝ մինչև 30 մ²',
+              'Մոտորացված մեկնարկ',
+            ],
             en: ['Width up to 6000 mm, depth up to 5000 mm', 'Area up to 30 m²', 'Motorised drive'],
           },
           gallery: [pereaGallery2, pereaGallery3, pereaIllustration],
@@ -700,7 +967,11 @@ export const warema: BrandCatalog = {
           },
           specs: {
             ru: ['Ширина до 6000 мм, глубина до 5000 мм', 'Площадь до 30 м²', 'Ткань Sunworker Top, дренажная сетка'],
-            hy: ['Լայնությունը՝ մինչև 6000 մմ, խորությունը՝ մինչև 5000 մմ', 'Մակերեսը՝ մինչև 30 մ²', 'Sunworker Top գործվածք, դրենաժային ցանց'],
+            hy: [
+              'Լայնությունը՝ մինչև 6000 մմ, խորությունը՝ մինչև 5000 մմ',
+              'Մակերեսը՝ մինչև 30 մ²',
+              'Sunworker Top գործվածք, դրենաժային ցանց',
+            ],
             en: ['Width up to 6000 mm, depth up to 5000 mm', 'Area up to 30 m²', 'Sunworker Top fabric, drainage grid'],
           },
           image: pereaP40weHero,
@@ -717,11 +988,15 @@ export const warema: BrandCatalog = {
           },
           specs: {
             ru: ['Ширина до 6500 мм, глубина до 7000 мм', 'Площадь до 35 м²', 'Технология натяжения secudrive®'],
-            hy: ['Լայնությունը՝ մինչև 6500 մմ, խորությունը՝ մինչև 7000 մմ', 'Մակերեսը՝ մինչև 35 մ²', 'secudrive® լարման տեխնոլոգիա'],
+            hy: [
+              'Լայնությունը՝ մինչև 6500 մմ, խորությունը՝ մինչև 7000 մմ',
+              'Մակերեսը՝ մինչև 35 մ²',
+              'secudrive® լարման տեխնոլոգիա',
+            ],
             en: ['Width up to 6500 mm, depth up to 7000 mm', 'Area up to 35 m²', 'secudrive® tensioning technology'],
           },
-          image: pereaP60,
-          gallery: [pereaP60Autumn, pereaP60Drainage],
+          image: pereaP60Autumn,
+          gallery: [pereaP60, pereaP60Drainage],
           sourceUrl: 'https://www.warema.com/en/awnings/pergola-awning-perea-p60/',
         },
         {
@@ -734,11 +1009,15 @@ export const warema: BrandCatalog = {
           },
           specs: {
             ru: ['Ширина до 6000 мм, глубина до 5000 мм', 'Технология secudrive®', 'Более 200 вариантов ткани'],
-            hy: ['Լայնությունը՝ մինչև 6000 մմ, խորությունը՝ մինչև 5000 մմ', 'secudrive® տեխնոլոգիա', '200-ից ավել գործվածքի տարբերակ'],
+            hy: [
+              'Լայնությունը՝ մինչև 6000 մմ, խորությունը՝ մինչև 5000 մմ',
+              'secudrive® տեխնոլոգիա',
+              '200-ից ավել գործվածքի տարբերակ',
+            ],
             en: ['Width up to 6000 mm, depth up to 5000 mm', 'secudrive® technology', '200+ fabric options'],
           },
-          image: pereaP70,
-          gallery: [pereaP70B, pereaP70Lakeside, pereaP70Kinematics],
+          image: pereaP70Lakeside,
+          gallery: [pereaP70, pereaP70B, pereaP70Kinematics],
           sourceUrl: 'https://www.warema.com/en/awnings/pergola-awning-perea-p70/',
         },
       ],
@@ -746,7 +1025,11 @@ export const warema: BrandCatalog = {
     {
       slug: 'fenstermarkisen',
       image: fenstermarkiseImg,
-      name: { ru: 'Маркизы для окон и ZIP-экраны', hy: 'Պատուհանի մարկիզաներ և ZIP-էկրաններ', en: 'Window Awnings & ZIP Screens' },
+      name: {
+        ru: 'Маркизы для окон и ZIP-экраны',
+        hy: 'Պատուհանի մարկիզաներ և ZIP-էկրաններ',
+        en: 'Window Awnings & ZIP Screens',
+      },
       intro: {
         ru: 'Затенение отдельных окон — семь конструкций монтажа: от заводской интеграции в новое окно до классических маркиз с отвесом и системы easyZIP, где ткань идёт в боковых направляющих без единого просвета и выдерживает порывы ветра до 150 км/ч.',
         hy: 'Առանձին պատուհանների ստվերապատում. յոթ տեղադրման կոնստրուկցիա՝ նոր պատուհանի մեջ գործարանային ինտեգրումից մինչև դասական մարկիզաներ և easyZIP համակարգ, որտեղ գործվածքը շարժվում է կողային ուղղորդիչներում առանց ճեղքի՝ դիմանալով մինչև 150 կմ/ժ քամու հորձանուտին։',
@@ -762,9 +1045,21 @@ export const warema: BrandCatalog = {
             en: 'An open or enclosed aluminium box in front of the window — the standard solution for shading a single opening.',
           },
           specs: {
-            ru: ['Направляющие: тросовая, рельсовая, easyZIP', 'easyZIP: до 6000×6000 мм (18 м²)', 'Открытый или скрытый в штукатурке короб'],
-            hy: ['Ուղղորդում՝ ճոպանային, ռելսային, easyZIP', 'easyZIP՝ մինչև 6000×6000 մմ (18 մ²)', 'Բաց կամ ծեփի մեջ թաքնված տուփ'],
-            en: ['Guidance: cable, rail, or easyZIP', 'easyZIP: up to 6000×6000 mm (18 m²)', 'Exposed or plaster-concealed box'],
+            ru: [
+              'Направляющие: тросовая, рельсовая, easyZIP',
+              'easyZIP: до 6000×6000 мм (18 м²)',
+              'Открытый или скрытый в штукатурке короб',
+            ],
+            hy: [
+              'Ուղղորդում՝ ճոպանային, ռելսային, easyZIP',
+              'easyZIP՝ մինչև 6000×6000 մմ (18 մ²)',
+              'Բաց կամ ծեփի մեջ թաքնված տուփ',
+            ],
+            en: [
+              'Guidance: cable, rail, or easyZIP',
+              'easyZIP: up to 6000×6000 mm (18 m²)',
+              'Exposed or plaster-concealed box',
+            ],
           },
           image: fenstermarkiseFrontMounted,
           gallery: [fenstermarkiseFrontMountedB],
@@ -779,9 +1074,21 @@ export const warema: BrandCatalog = {
             en: 'Fixed directly to the window at the factory and installed together with it as one unit — a solution for new construction where the box and guide rails can be fully concealed in the render.',
           },
           specs: {
-            ru: ['Максимум 3000×3100 мм (9 м²)', 'Ветростойкая направляющая easyZIP', 'Короб под кладку, ревизия снаружи'],
-            hy: ['Առավելագույնը 3000×3100 մմ (9 մ²)', 'Քամակայուն easyZIP ուղղորդում', 'Տուփ որմնադրության համար, վերանայում դրսից'],
-            en: ['Max 3000×3100 mm (9 m²)', 'Wind-stable easyZIP guidance', 'Box for masonry, inspection access outside'],
+            ru: [
+              'Максимум 3000×3100 мм (9 м²)',
+              'Ветростойкая направляющая easyZIP',
+              'Короб под кладку, ревизия снаружи',
+            ],
+            hy: [
+              'Առավելագույնը 3000×3100 մմ (9 մ²)',
+              'Քամակայուն easyZIP ուղղորդում',
+              'Տուփ որմնադրության համար, վերանայում դրսից',
+            ],
+            en: [
+              'Max 3000×3100 mm (9 m²)',
+              'Wind-stable easyZIP guidance',
+              'Box for masonry, inspection access outside',
+            ],
           },
           image: fmTopMountedHero,
           gallery: [fmTopMountedB, fmTopMountedC],
@@ -796,9 +1103,21 @@ export const warema: BrandCatalog = {
             en: 'Coordinated integration into the façade — the box, guide rails, end rail and drive are matched to the specific construction: insulated façade, existing niche, or visible mounting in the window reveal.',
           },
           specs: {
-            ru: ['Максимум 4500×4500 мм (18 м²)', 'Тросовая, рельсовая или easyZIP направляющая', 'Варианты: под ETICS-фасад, нишу или откос'],
-            hy: ['Առավելագույնը 4500×4500 մմ (18 մ²)', 'Ճոպանային, ռելսային կամ easyZIP ուղղորդում', 'Տարբերակներ՝ ETICS ֆասադի, խորշի կամ լուսամուտի համար'],
-            en: ['Max 4500×4500 mm (18 m²)', 'Cable, rail or easyZIP guidance', 'Variants for ETICS façades, niches or reveals'],
+            ru: [
+              'Максимум 4500×4500 мм (18 м²)',
+              'Тросовая, рельсовая или easyZIP направляющая',
+              'Варианты: под ETICS-фасад, нишу или откос',
+            ],
+            hy: [
+              'Առավելագույնը 4500×4500 մմ (18 մ²)',
+              'Ճոպանային, ռելսային կամ easyZIP ուղղորդում',
+              'Տարբերակներ՝ ETICS ֆասադի, խորշի կամ լուսամուտի համար',
+            ],
+            en: [
+              'Max 4500×4500 mm (18 m²)',
+              'Cable, rail or easyZIP guidance',
+              'Variants for ETICS façades, niches or reveals',
+            ],
           },
           image: fmWindowSystemHero,
           gallery: [fmWindowSystemB, fmWindowSystemC],
@@ -813,8 +1132,16 @@ export const warema: BrandCatalog = {
             en: 'Uses an existing niche or lintel above the window instead of a separate box — when retracted, the fabric and drive are barely visible on the façade.',
           },
           specs: {
-            ru: ['Максимум 4000×4500 мм (18 м²)', 'Без отдельного короба', 'Тросовая, рельсовая, отвесная или easyZIP направляющая'],
-            hy: ['Առավելագույնը 4000×4500 մմ (18 մ²)', 'Առանց առանձին տուփի', 'Ճոպանային, ռելսային, ծայրագլանային կամ easyZIP ուղղորդում'],
+            ru: [
+              'Максимум 4000×4500 мм (18 м²)',
+              'Без отдельного короба',
+              'Тросовая, рельсовая, отвесная или easyZIP направляющая',
+            ],
+            hy: [
+              'Առավելագույնը 4000×4500 մմ (18 մ²)',
+              'Առանց առանձին տուփի',
+              'Ճոպանային, ռելսային, ծայրագլանային կամ easyZIP ուղղորդում',
+            ],
             en: ['Max 4000×4500 mm (18 m²)', 'No separate box', 'Cable, rail, drop-arm or easyZIP guidance'],
           },
           image: fmShaftHero,
@@ -830,9 +1157,21 @@ export const warema: BrandCatalog = {
             en: 'A hybrid design: the upper section runs on vertical guides while the lower edge projects on arms — a canopy against both sun and rain.',
           },
           specs: {
-            ru: ['Максимум 2500×2900 мм (7,3 м²)', 'Совмещает вертикальную и выносную защиту', 'Ручной или моторизованный привод'],
-            hy: ['Առավելագույնը 2500×2900 մմ (7,3 մ²)', 'Համատեղում է ուղղահայաց և դուրս եկող պաշտպանությունը', 'Ձեռքի կամ մոտորացված մեկնարկ'],
-            en: ['Max 2500×2900 mm (7.3 m²)', 'Combines vertical and projecting protection', 'Manual or motorised drive'],
+            ru: [
+              'Максимум 2500×2900 мм (7,3 м²)',
+              'Совмещает вертикальную и выносную защиту',
+              'Ручной или моторизованный привод',
+            ],
+            hy: [
+              'Առավելագույնը 2500×2900 մմ (7,3 մ²)',
+              'Համատեղում է ուղղահայաց և դուրս եկող պաշտպանությունը',
+              'Ձեռքի կամ մոտորացված մեկնարկ',
+            ],
+            en: [
+              'Max 2500×2900 mm (7.3 m²)',
+              'Combines vertical and projecting protection',
+              'Manual or motorised drive',
+            ],
           },
           image: markisoletteImg,
           gallery: [markisoletteB],
@@ -847,8 +1186,16 @@ export const warema: BrandCatalog = {
             en: 'The fabric lowers vertically while lateral arms simultaneously project it forwards — the sloping panel creates shade while retaining the view outside. Available as open, cassette or shaft-integrated designs.',
           },
           specs: {
-            ru: ['Максимум 4000×1600 мм (6,4 м²)', 'Открытый, кассетный или безкоробный монтаж', 'Ручной или моторизованный привод'],
-            hy: ['Առավելագույնը 4000×1600 մմ (6,4 մ²)', 'Բաց, կասետային կամ առանց տուփի տեղադրում', 'Ձեռքի կամ մոտորացված մեկնարկ'],
+            ru: [
+              'Максимум 4000×1600 мм (6,4 м²)',
+              'Открытый, кассетный или безкоробный монтаж',
+              'Ручной или моторизованный привод',
+            ],
+            hy: [
+              'Առավելագույնը 4000×1600 մմ (6,4 մ²)',
+              'Բաց, կասետային կամ առանց տուփի տեղադրում',
+              'Ձեռքի կամ մոտորացված մեկնարկ',
+            ],
             en: ['Max 4000×1600 mm (6.4 m²)', 'Open, cassette or box-free installation', 'Manual or motorised drive'],
           },
           image: fmDropArmHero,
@@ -864,9 +1211,21 @@ export const warema: BrandCatalog = {
             en: 'A proprietary guide-rail technology: the fabric edge is locked along the full length of the rail for a perfectly taut, gap-free panel even in strong wind.',
           },
           specs: {
-            ru: ['Тестированная ветроустойчивость до 150 км/ч', 'Кассетный, безкассетный или встраиваемый короб', 'Максимум 6000×6000 мм'],
-            hy: ['Փորձարկված քամակայունություն մինչև 150 կմ/ժ', 'Կասետային, առանց կասետի կամ ներկառուցվող տուփ', 'Առավելագույնը 6000×6000 մմ'],
-            en: ['Tested wind resistance up to 150 km/h', 'Cassette, cassette-free or built-in box', 'Max 6000×6000 mm'],
+            ru: [
+              'Тестированная ветроустойчивость до 150 км/ч',
+              'Кассетный, безкассетный или встраиваемый короб',
+              'Максимум 6000×6000 мм',
+            ],
+            hy: [
+              'Փորձարկված քամակայունություն մինչև 150 կմ/ժ',
+              'Կասետային, առանց կասետի կամ ներկառուցվող տուփ',
+              'Առավելագույնը 6000×6000 մմ',
+            ],
+            en: [
+              'Tested wind resistance up to 150 km/h',
+              'Cassette, cassette-free or built-in box',
+              'Max 6000×6000 mm',
+            ],
           },
           image: easyzipImg,
           gallery: [easyzipB],
@@ -877,7 +1236,11 @@ export const warema: BrandCatalog = {
     {
       slug: 'senkrechtmarkisen',
       image: senkrechtmarkiseImg,
-      name: { ru: 'Вертикальные маркизы и фасадные экраны', hy: 'Ուղղահայաց մարկիզաներ և ճակատային էկրաններ', en: 'Vertical Awnings & Façade Screens' },
+      name: {
+        ru: 'Вертикальные маркизы и фасадные экраны',
+        hy: 'Ուղղահայաց մարկիզաներ և ճակատային էկրաններ',
+        en: 'Vertical Awnings & Façade Screens',
+      },
       intro: {
         ru: 'Защита больших остеклённых фасадов и лоджий от солнца и посторонних взглядов текстильным полотном на тросовых или рельсовых направляющих.',
         hy: 'Մեծ ապակեպատ ճակատների և լոջիաների պաշտպանություն արևից և կողմնակի հայացքից՝ տեքստիլ գործվածքով ճոպանային կամ ռելսային ուղղորդիչների վրա։',
@@ -910,8 +1273,16 @@ export const warema: BrandCatalog = {
             en: 'Classic side rails give the fabric panel maximum stability in wind.',
           },
           specs: {
-            ru: ['Максимум 3000×3000 мм (9 м²)', 'Формы короба: прямоугольная, полукруглая, круглая', 'Высота короба 75–110 мм'],
-            hy: ['Առավելագույնը 3000×3000 մմ (9 մ²)', 'Տուփի ձևեր՝ ուղղանկյուն, կիսակլոր, կլոր', 'Տուփի բարձրությունը՝ 75–110 մմ'],
+            ru: [
+              'Максимум 3000×3000 мм (9 м²)',
+              'Формы короба: прямоугольная, полукруглая, круглая',
+              'Высота короба 75–110 мм',
+            ],
+            hy: [
+              'Առավելագույնը 3000×3000 մմ (9 մ²)',
+              'Տուփի ձևեր՝ ուղղանկյուն, կիսակլոր, կլոր',
+              'Տուփի բարձրությունը՝ 75–110 մմ',
+            ],
             en: ['Max 3000×3000 mm (9 m²)', 'Box shapes: rectangular, half-round, round', 'Box height 75–110 mm'],
           },
           image: senkrechtRail,
@@ -944,7 +1315,11 @@ export const warema: BrandCatalog = {
           },
           specs: {
             ru: ['Высота до 2500 мм, вылет до 5000 мм', 'Площадь до 10 м²', 'Прямая или наклонная кромка ткани'],
-            hy: ['Բարձրությունը՝ մինչև 2500 մմ, երկարությունը՝ մինչև 5000 մմ', 'Մակերեսը՝ մինչև 10 մ²', 'Գործվածքի ուղիղ կամ թեք եզր'],
+            hy: [
+              'Բարձրությունը՝ մինչև 2500 մմ, երկարությունը՝ մինչև 5000 մմ',
+              'Մակերեսը՝ մինչև 10 մ²',
+              'Գործվածքի ուղիղ կամ թեք եզր',
+            ],
             en: ['Height up to 2500 mm, extension up to 5000 mm', 'Area up to 10 m²', 'Straight or sloped fabric edge'],
           },
           image: patioSideHero,
@@ -956,7 +1331,11 @@ export const warema: BrandCatalog = {
     {
       slug: 'climara',
       image: climaraW10,
-      name: { ru: 'Маркизы для зимнего сада Climara', hy: 'Climara ձմեռային այգու մարկիզաներ', en: 'Climara Conservatory Awnings' },
+      name: {
+        ru: 'Маркизы для зимнего сада Climara',
+        hy: 'Climara ձմեռային այգու մարկիզաներ',
+        en: 'Climara Conservatory Awnings',
+      },
       intro: {
         ru: 'Затенение остеклённых крыш и зимних садов — восемь моделей под скатные, вальмовые и нестандартные формы крыши, внутренние и внешние, площадь полотна до 60 м².',
         hy: 'Ապակեպատ տանիքների և ձմեռային այգիների ստվերապատում. ութ մոդել՝ թեք, բարդ և ոչ ստանդարտ տանիքի ձևերի համար, ներքին և արտաքին, գործվածքի մակերես մինչև 60 մ²։',
@@ -972,9 +1351,21 @@ export const warema: BrandCatalog = {
             en: 'An external awning with an offset guide rail that extends beyond the track — reaches hard-to-shade areas of hipped or sloped conservatories.',
           },
           specs: {
-            ru: ['Ширина до 6000 мм, длина до 4500 мм', 'Площадь до 24 м²', 'Направляющие крепятся на существующий профиль зимнего сада'],
-            hy: ['Լայնությունը՝ մինչև 6000 մմ, երկարությունը՝ մինչև 4500 մմ', 'Մակերեսը՝ մինչև 24 մ²', 'Ուղղորդիչները ամրացվում են ձմեռային այգու առկա պրոֆիլին'],
-            en: ['Width up to 6000 mm, length up to 4500 mm', 'Area up to 24 m²', 'Guide rails mount onto the existing conservatory profile'],
+            ru: [
+              'Ширина до 6000 мм, длина до 4500 мм',
+              'Площадь до 24 м²',
+              'Направляющие крепятся на существующий профиль зимнего сада',
+            ],
+            hy: [
+              'Լայնությունը՝ մինչև 6000 մմ, երկարությունը՝ մինչև 4500 մմ',
+              'Մակերեսը՝ մինչև 24 մ²',
+              'Ուղղորդիչները ամրացվում են ձմեռային այգու առկա պրոֆիլին',
+            ],
+            en: [
+              'Width up to 6000 mm, length up to 4500 mm',
+              'Area up to 24 m²',
+              'Guide rails mount onto the existing conservatory profile',
+            ],
           },
           image: climaraW7Hero,
           gallery: [climaraW7B, climaraW7Exterior],
@@ -989,8 +1380,16 @@ export const warema: BrandCatalog = {
             en: 'An internal awning with a counter-pull system — installed under the roof and fully protected from wind, rain and soiling, with an optional lowerable valance for extra privacy.',
           },
           specs: {
-            ru: ['Максимум 6000×6000 мм (30 м²)', 'Внутренний монтаж под крышей', 'Опциональная выдвижная планка с ручным приводом'],
-            hy: ['Առավելագույնը 6000×6000 մմ (30 մ²)', 'Ինտերիերում տեղադրում տանիքի տակ', 'Հավելյալ դուրս եկող պլանկա ձեռքի մեկնարկով'],
+            ru: [
+              'Максимум 6000×6000 мм (30 м²)',
+              'Внутренний монтаж под крышей',
+              'Опциональная выдвижная планка с ручным приводом',
+            ],
+            hy: [
+              'Առավելագույնը 6000×6000 մմ (30 մ²)',
+              'Ինտերիերում տեղադրում տանիքի տակ',
+              'Հավելյալ դուրս եկող պլանկա ձեռքի մեկնարկով',
+            ],
             en: ['Max 6000×6000 mm (30 m²)', 'Internal installation under the roof', 'Optional crank-operated valance'],
           },
           image: climaraW9Hero,
@@ -1006,8 +1405,16 @@ export const warema: BrandCatalog = {
             en: 'secudrive® technology for large areas, with optional integrated LED lighting in the guide rails.',
           },
           specs: {
-            ru: ['Ширина до 6500 мм, длина до 6000 мм', 'Площадь до 30 м²', 'Круглая или прямоугольная накрывающая планка'],
-            hy: ['Լայնությունը՝ մինչև 6500 մմ, երկարությունը՝ մինչև 6000 մմ', 'Մակերեսը՝ մինչև 30 մ²', 'Կլոր կամ ուղղանկյուն ծածկող պլանկա'],
+            ru: [
+              'Ширина до 6500 мм, длина до 6000 мм',
+              'Площадь до 30 м²',
+              'Круглая или прямоугольная накрывающая планка',
+            ],
+            hy: [
+              'Լայնությունը՝ մինչև 6500 մմ, երկարությունը՝ մինչև 6000 մմ',
+              'Մակերեսը՝ մինչև 30 մ²',
+              'Կլոր կամ ուղղանկյուն ծածկող պլանկա',
+            ],
             en: ['Width up to 6500 mm, length up to 6000 mm', 'Area up to 30 m²', 'Round or rectangular cover profile'],
           },
           image: climaraW10Hero,
@@ -1023,9 +1430,21 @@ export const warema: BrandCatalog = {
             en: 'Joined guide rails allow an extremely long projection — up to 12 metres with a small cover panel, using secudrive® technology for a completely gap-free fabric.',
           },
           specs: {
-            ru: ['Максимум 6500×12000 мм (60 м²)', 'Состыкованные направляющие для большой длины', 'Технология secudrive® без просвета в ткани'],
-            hy: ['Առավելագույնը 6500×12000 մմ (60 մ²)', 'Միացված ուղղորդիչներ մեծ երկարության համար', 'secudrive® տեխնոլոգիա՝ առանց գործվածքի ճեղքի'],
-            en: ['Max 6500×12000 mm (60 m²)', 'Joined guide rails for extra-long projections', 'Gap-free fabric via secudrive® technology'],
+            ru: [
+              'Максимум 6500×12000 мм (60 м²)',
+              'Состыкованные направляющие для большой длины',
+              'Технология secudrive® без просвета в ткани',
+            ],
+            hy: [
+              'Առավելագույնը 6500×12000 մմ (60 մ²)',
+              'Միացված ուղղորդիչներ մեծ երկարության համար',
+              'secudrive® տեխնոլոգիա՝ առանց գործվածքի ճեղքի',
+            ],
+            en: [
+              'Max 6500×12000 mm (60 m²)',
+              'Joined guide rails for extra-long projections',
+              'Gap-free fabric via secudrive® technology',
+            ],
           },
           image: climaraW10bHero,
           gallery: [climaraW10bB],
@@ -1040,8 +1459,16 @@ export const warema: BrandCatalog = {
             en: 'An external awning for large areas with an optimised counter-pull system and an additional brush seal — combines with the Climara D3 for a uniform look on architecturally complex conservatories.',
           },
           specs: {
-            ru: ['Максимум 6000×6000 мм (30 м²)', 'Усовершенствованная система обратной тяги', 'Сочетается с Climara D3'],
-            hy: ['Առավելագույնը 6000×6000 մմ (30 մ²)', 'Կատարելագործված հակադարձ քաշքշուկի համակարգ', 'Համադրվում է Climara D3-ի հետ'],
+            ru: [
+              'Максимум 6000×6000 мм (30 м²)',
+              'Усовершенствованная система обратной тяги',
+              'Сочетается с Climara D3',
+            ],
+            hy: [
+              'Առավելագույնը 6000×6000 մմ (30 մ²)',
+              'Կատարելագործված հակադարձ քաշքշուկի համակարգ',
+              'Համադրվում է Climara D3-ի հետ',
+            ],
             en: ['Max 6000×6000 mm (30 m²)', 'Optimised counter-pull system', 'Combines with the Climara D3'],
           },
           image: climaraW19Hero,
@@ -1057,9 +1484,21 @@ export const warema: BrandCatalog = {
             en: 'Equipped with the WMS sensor system — automatically responds to sun, wind and precipitation.',
           },
           specs: {
-            ru: ['Ширина до 6500 мм, длина до 6000 мм', 'Датчики солнца, ветра, дождя (WMS)', 'Угловая накрывающая планка (опция)'],
-            hy: ['Լայնությունը՝ մինչև 6500 մմ, երկարությունը՝ մինչև 6000 մմ', 'Արև, քամի, անձրև սենսորներ (WMS)', 'Անկյունային ծածկող պլանկա (հավելյալ)'],
-            en: ['Width up to 6500 mm, length up to 6000 mm', 'Sun, wind and rain sensors (WMS)', 'Angular cover profile (optional)'],
+            ru: [
+              'Ширина до 6500 мм, длина до 6000 мм',
+              'Датчики солнца, ветра, дождя (WMS)',
+              'Угловая накрывающая планка (опция)',
+            ],
+            hy: [
+              'Լայնությունը՝ մինչև 6500 մմ, երկարությունը՝ մինչև 6000 մմ',
+              'Արև, քամի, անձրև սենսորներ (WMS)',
+              'Անկյունային ծածկող պլանկա (հավելյալ)',
+            ],
+            en: [
+              'Width up to 6500 mm, length up to 6000 mm',
+              'Sun, wind and rain sensors (WMS)',
+              'Angular cover profile (optional)',
+            ],
           },
           image: climaraW20,
           gallery: [climaraW20B],
@@ -1075,7 +1514,11 @@ export const warema: BrandCatalog = {
           },
           specs: {
             ru: ['Максимум 4000×5000 мм (10 м²)', 'Для треугольных и трапециевидных скатов', 'Компактная кассета'],
-            hy: ['Առավելագույնը 4000×5000 մմ (10 մ²)', 'Եռանկյունաձև և սեղանաձև թեքությունների համար', 'Կոմպակտ կասետա'],
+            hy: [
+              'Առավելագույնը 4000×5000 մմ (10 մ²)',
+              'Եռանկյունաձև և սեղանաձև թեքությունների համար',
+              'Կոմպակտ կասետա',
+            ],
             en: ['Max 4000×5000 mm (10 m²)', 'For triangular and trapezoidal slopes', 'Compact cassette'],
           },
           image: climaraD3,
@@ -1103,9 +1546,21 @@ export const warema: BrandCatalog = {
             en: 'The flagship of the range: slats open fully or close in stages, radio or smart control, and up to 10 years of extended warranty.',
           },
           specs: {
-            ru: ['Максимум 4750×6330 мм', 'Поворотные ламели с несколькими положениями', 'LED-подсветка и радиообогреватели опционально'],
-            hy: ['Առավելագույնը 4750×6330 մմ', 'Պտտվող լամելներ մի քանի դիրքով', 'LED լուսավորություն և ջեռուցիչներ՝ հավելյալ'],
-            en: ['Max 4750×6330 mm', 'Rotating slats with multiple positions', 'Optional LED lighting and radiant heaters'],
+            ru: [
+              'Максимум 4750×6330 мм',
+              'Поворотные ламели с несколькими положениями',
+              'LED-подсветка и радиообогреватели опционально',
+            ],
+            hy: [
+              'Առավելագույնը 4750×6330 մմ',
+              'Պտտվող լամելներ մի քանի դիրքով',
+              'LED լուսավորություն և ջեռուցիչներ՝ հավելյալ',
+            ],
+            en: [
+              'Max 4750×6330 mm',
+              'Rotating slats with multiple positions',
+              'Optional LED lighting and radiant heaters',
+            ],
           },
           image: lamaxaL70AerialPool,
           gallery: [lamaxaL70Detail, lamaxaL70StoneHouse],
@@ -1120,9 +1575,21 @@ export const warema: BrandCatalog = {
             en: 'The entry model in the range — available with a glass roof (View) or a retractable fabric roof (Tex).',
           },
           specs: {
-            ru: ['Максимум 4500×6020 мм (расширенные конфигурации до 7000×4500 мм)', 'Варианты: стандарт, View (стекло), Tex (ткань)', 'Настенное или отдельно стоящее крепление'],
-            hy: ['Առավելագույնը 4500×6020 մմ (ընդլայնված կոնֆիգուրացիաներ մինչև 7000×4500 մմ)', 'Տարբերակներ՝ ստանդարտ, View (ապակի), Tex (գործվածք)', 'Պատին ամրացվող կամ ազատ կանգնած'],
-            en: ['Max 4500×6020 mm (extended configurations up to 7000×4500 mm)', 'Variants: standard, View (glass), Tex (fabric)', 'Wall-mounted or free-standing'],
+            ru: [
+              'Максимум 4500×6020 мм (расширенные конфигурации до 7000×4500 мм)',
+              'Варианты: стандарт, View (стекло), Tex (ткань)',
+              'Настенное или отдельно стоящее крепление',
+            ],
+            hy: [
+              'Առավելագույնը 4500×6020 մմ (ընդլայնված կոնֆիգուրացիաներ մինչև 7000×4500 մմ)',
+              'Տարբերակներ՝ ստանդարտ, View (ապակի), Tex (գործվածք)',
+              'Պատին ամրացվող կամ ազատ կանգնած',
+            ],
+            en: [
+              'Max 4500×6020 mm (extended configurations up to 7000×4500 mm)',
+              'Variants: standard, View (glass), Tex (fabric)',
+              'Wall-mounted or free-standing',
+            ],
           },
           image: lamaxaL50,
           gallery: [lamaxaL50B, lamaxaL50C],
@@ -1137,9 +1604,21 @@ export const warema: BrandCatalog = {
             en: 'A fabric roof instead of slats — the same slender frame with thin crossbeams, with the fabric adjustable along its full length and no side gaps thanks to secudrive® guidance.',
           },
           specs: {
-            ru: ['Максимум 6000×4500 мм', 'Тканевая крыша вместо ламелей', 'Сочетается со стеклянными раздвижными системами и жалюзи'],
-            hy: ['Առավելագույնը 6000×4500 մմ', 'Գործվածքային տանիք լամելների փոխարեն', 'Համադրվում է ապակե սահող համակարգերի և ժալյուզիների հետ'],
-            en: ['Max 6000×4500 mm', 'Fabric roof instead of slats', 'Combinable with glass sliding systems and sash frames'],
+            ru: [
+              'Максимум 6000×4500 мм',
+              'Тканевая крыша вместо ламелей',
+              'Сочетается со стеклянными раздвижными системами и жалюзи',
+            ],
+            hy: [
+              'Առավելագույնը 6000×4500 մմ',
+              'Գործվածքային տանիք լամելների փոխարեն',
+              'Համադրվում է ապակե սահող համակարգերի և ժալյուզիների հետ',
+            ],
+            en: [
+              'Max 6000×4500 mm',
+              'Fabric roof instead of slats',
+              'Combinable with glass sliding systems and sash frames',
+            ],
           },
           image: lamaxaL50TexHero,
           gallery: [lamaxaL50TexB],
@@ -1154,9 +1633,21 @@ export const warema: BrandCatalog = {
             en: 'The most slender cubic glass roof on the market — year-round weather protection with integrated drainage, keeping the space bright even in overcast weather.',
           },
           specs: {
-            ru: ['Максимум 7000×4500 мм', 'Стеклянная крыша со встроенным водоотводом', 'Сочетается с внутренней или внешней маркизой Climara'],
-            hy: ['Առավելագույնը 7000×4500 մմ', 'Ապակե տանիք ներկառուցված ջրահեռացումով', 'Համադրվում է Climara ինտերիերի կամ արտաքին մարկիզայի հետ'],
-            en: ['Max 7000×4500 mm', 'Glass roof with integrated drainage', 'Combinable with an internal or external Climara awning'],
+            ru: [
+              'Максимум 7000×4500 мм',
+              'Стеклянная крыша со встроенным водоотводом',
+              'Сочетается с внутренней или внешней маркизой Climara',
+            ],
+            hy: [
+              'Առավելագույնը 7000×4500 մմ',
+              'Ապակե տանիք ներկառուցված ջրահեռացումով',
+              'Համադրվում է Climara ինտերիերի կամ արտաքին մարկիզայի հետ',
+            ],
+            en: [
+              'Max 7000×4500 mm',
+              'Glass roof with integrated drainage',
+              'Combinable with an internal or external Climara awning',
+            ],
           },
           image: lamaxaL50ViewHero,
           gallery: [lamaxaL50ViewB],
@@ -1171,9 +1662,21 @@ export const warema: BrandCatalog = {
             en: 'A free-standing structure with drainage integrated into the posts — reliable rain protection when closed.',
           },
           specs: {
-            ru: ['Встроенные водостоки в стойках', 'Полностью закрывается для защиты от дождя', 'Радиоуправление совместимо с WMS'],
-            hy: ['Ներկառուցված ջրահեռացում հենասյուներում', 'Ամբողջովին փակվում է անձրևից պաշտպանվելու համար', 'Ռադիոկառավարումը համատեղելի է WMS-ի հետ'],
-            en: ['Drainage integrated into the posts', 'Fully closes for rain protection', 'Radio control compatible with WMS'],
+            ru: [
+              'Встроенные водостоки в стойках',
+              'Полностью закрывается для защиты от дождя',
+              'Радиоуправление совместимо с WMS',
+            ],
+            hy: [
+              'Ներկառուցված ջրահեռացում հենասյուներում',
+              'Ամբողջովին փակվում է անձրևից պաշտպանվելու համար',
+              'Ռադիոկառավարումը համատեղելի է WMS-ի հետ',
+            ],
+            en: [
+              'Drainage integrated into the posts',
+              'Fully closes for rain protection',
+              'Radio control compatible with WMS',
+            ],
           },
           image: lamaxaL60,
           gallery: [lamaxaL60B],
@@ -1188,9 +1691,21 @@ export const warema: BrandCatalog = {
             en: 'A modular system for large areas — multiple bays connect via a central pole in a row or star layout, also suitable for commercial venues.',
           },
           specs: {
-            ru: ['Максимум 6000×4500 мм на секцию', 'Стыковка нескольких секций через центральную стойку', 'Комбинируется с L60 Line для гибкой конфигурации'],
-            hy: ['Առավելագույնը 6000×4500 մմ մեկ հատվածում', 'Մի քանի հատվածի միացում կենտրոնական սյան միջոցով', 'Համադրվում է L60 Line-ի հետ ճկուն կոնֆիգուրացիայի համար'],
-            en: ['Max 6000×4500 mm per bay', 'Multiple bays connect via a central pole', 'Combinable with the L60 Line for a flexible layout'],
+            ru: [
+              'Максимум 6000×4500 мм на секцию',
+              'Стыковка нескольких секций через центральную стойку',
+              'Комбинируется с L60 Line для гибкой конфигурации',
+            ],
+            hy: [
+              'Առավելագույնը 6000×4500 մմ մեկ հատվածում',
+              'Մի քանի հատվածի միացում կենտրոնական սյան միջոցով',
+              'Համադրվում է L60 Line-ի հետ ճկուն կոնֆիգուրացիայի համար',
+            ],
+            en: [
+              'Max 6000×4500 mm per bay',
+              'Multiple bays connect via a central pole',
+              'Combinable with the L60 Line for a flexible layout',
+            ],
           },
           image: lamaxaL70LineHero,
           gallery: [lamaxaL70LineB],
@@ -1217,9 +1732,21 @@ export const warema: BrandCatalog = {
             en: 'A fully automatic sail with the drive concealed inside the fabric roller — the first system of its kind with an arched roof shape.',
           },
           specs: {
-            ru: ['Ширина до 9000 мм, вынос до 6500 мм', 'Треугольная симметричная и асимметричная форма', 'Регулировка высоты подъёма'],
-            hy: ['Լայնությունը՝ մինչև 9000 մմ, դուրսբերումը՝ մինչև 6500 մմ', 'Եռանկյունաձև սիմետրիկ և ասիմետրիկ ձև', 'Բարձրության կարգավորում'],
-            en: ['Width up to 9000 mm, projection up to 6500 mm', 'Symmetrical and asymmetrical triangular shape', 'Adjustable mounting height'],
+            ru: [
+              'Ширина до 9000 мм, вынос до 6500 мм',
+              'Треугольная симметричная и асимметричная форма',
+              'Регулировка высоты подъёма',
+            ],
+            hy: [
+              'Լայնությունը՝ մինչև 9000 մմ, դուրսբերումը՝ մինչև 6500 մմ',
+              'Եռանկյունաձև սիմետրիկ և ասիմետրիկ ձև',
+              'Բարձրության կարգավորում',
+            ],
+            en: [
+              'Width up to 9000 mm, projection up to 6500 mm',
+              'Symmetrical and asymmetrical triangular shape',
+              'Adjustable mounting height',
+            ],
           },
           image: soneaModel,
           gallery: [soneaS70B],
@@ -1235,7 +1762,11 @@ export const warema: BrandCatalog = {
           },
           specs: {
             ru: ['Ширина до 9000 мм, вынос до 6500 мм', 'Ручной крановый механизм', 'Треугольная форма'],
-            hy: ['Լայնությունը՝ մինչև 9000 մմ, դուրսբերումը՝ մինչև 6500 մմ', 'Ձեռքով պտուտակահանման մեխանիզմ', 'Եռանկյունաձև ձև'],
+            hy: [
+              'Լայնությունը՝ մինչև 9000 մմ, դուրսբերումը՝ մինչև 6500 մմ',
+              'Ձեռքով պտուտակահանման մեխանիզմ',
+              'Եռանկյունաձև ձև',
+            ],
             en: ['Width up to 9000 mm, projection up to 6500 mm', 'Manual crank mechanism', 'Triangular shape'],
           },
           image: soneaS50,
@@ -1251,9 +1782,21 @@ export const warema: BrandCatalog = {
             en: 'A rectangular shape for regular geometries — manual drive with adjustable height.',
           },
           specs: {
-            ru: ['Ширина до 9000 мм, вынос до 4255 мм', 'Квадратная/прямоугольная форма', 'Настенное или отдельно стоящее крепление'],
-            hy: ['Լայնությունը՝ մինչև 9000 մմ, դուրսբերումը՝ մինչև 4255 մմ', 'Քառակուսի/ուղղանկյուն ձև', 'Պատին ամրացվող կամ ազատ կանգնած'],
-            en: ['Width up to 9000 mm, projection up to 4255 mm', 'Square/rectangular shape', 'Wall-mounted or free-standing'],
+            ru: [
+              'Ширина до 9000 мм, вынос до 4255 мм',
+              'Квадратная/прямоугольная форма',
+              'Настенное или отдельно стоящее крепление',
+            ],
+            hy: [
+              'Լայնությունը՝ մինչև 9000 մմ, դուրսբերումը՝ մինչև 4255 մմ',
+              'Քառակուսի/ուղղանկյուն ձև',
+              'Պատին ամրացվող կամ ազատ կանգնած',
+            ],
+            en: [
+              'Width up to 9000 mm, projection up to 4255 mm',
+              'Square/rectangular shape',
+              'Wall-mounted or free-standing',
+            ],
           },
           image: soneaS40,
           gallery: [soneaS40B],
@@ -1280,8 +1823,16 @@ export const warema: BrandCatalog = {
             en: 'A compact roller mesh with brush seals — extends only when needed, taking up no space in the opening.',
           },
           specs: {
-            ru: ['Максимум 2200×2800 мм (4 м²)', 'Плавное закрытие с тормозом', 'Щёточные уплотнители в кассете и направляющих'],
-            hy: ['Առավելագույնը 2200×2800 մմ (4 մ²)', 'Հարթ փակում արգելակով', 'Խոզանակավոր կնիքներ կասետայում և ուղղորդիչներում'],
+            ru: [
+              'Максимум 2200×2800 мм (4 м²)',
+              'Плавное закрытие с тормозом',
+              'Щёточные уплотнители в кассете и направляющих',
+            ],
+            hy: [
+              'Առավելագույնը 2200×2800 մմ (4 մ²)',
+              'Հարթ փակում արգելակով',
+              'Խոզանակավոր կնիքներ կասետայում և ուղղորդիչներում',
+            ],
             en: ['Max 2200×2800 mm (4 m²)', 'Slow-close braking mechanism', 'Brush seals in cassette and side tracks'],
           },
           image: insektenRoller,
@@ -1297,7 +1848,11 @@ export const warema: BrandCatalog = {
             en: 'A sliding screen door for large openings and patio doors — available in 1- or 2-panel configurations.',
           },
           specs: {
-            ru: ['Для больших остеклённых проёмов', 'Один или два раздвижных полотна', 'Плавный ход по нижней направляющей'],
+            ru: [
+              'Для больших остеклённых проёмов',
+              'Один или два раздвижных полотна',
+              'Плавный ход по нижней направляющей',
+            ],
             hy: ['Մեծ ապակեպատ բացվածքների համար', 'Մեկ կամ երկու սահող կտոր', 'Հարթ ընթացք ստորին ուղղորդիչով'],
             en: ['For large glazed openings', 'One or two sliding panels', 'Smooth motion along the bottom track'],
           },
@@ -1315,7 +1870,11 @@ export const warema: BrandCatalog = {
           },
           specs: {
             ru: ['Для проёмов увеличенной ширины', 'Ретрактация в боковую кассету', 'Плавный ход без перекосов'],
-            hy: ['Ընդլայնված լայնության բացվածքների համար', 'Հեռացում կողային կասետայի մեջ', 'Հարթ ընթացք առանց շեղման'],
+            hy: [
+              'Ընդլայնված լայնության բացվածքների համար',
+              'Հեռացում կողային կասետայի մեջ',
+              'Հարթ ընթացք առանց շեղման',
+            ],
             en: ['For extra-wide openings', 'Retracts into a side cassette', 'Smooth, straight-running motion'],
           },
           image: grandslideImg,
@@ -1331,9 +1890,21 @@ export const warema: BrandCatalog = {
             en: 'The pleated mesh slides sideways and folds compactly into the frame — a solution for narrow patio and balcony doors with no room for a hinged or sliding construction.',
           },
           specs: {
-            ru: ['Максимум 2230×2630 мм (5,7 м²)', 'Управление изнутри или снаружи за поручень', 'Не требует пространства для распашного хода'],
-            hy: ['Առավելագույնը 2230×2630 մմ (5,7 մ²)', 'Կառավարում ներսից կամ դրսից՝ բռնակով', 'Չի պահանջում տարածք բացվող ընթացքի համար'],
-            en: ['Max 2230×2630 mm (5.7 m²)', 'Operated from inside or outside via a handle rail', 'No swing clearance required'],
+            ru: [
+              'Максимум 2230×2630 мм (5,7 м²)',
+              'Управление изнутри или снаружи за поручень',
+              'Не требует пространства для распашного хода',
+            ],
+            hy: [
+              'Առավելագույնը 2230×2630 մմ (5,7 մ²)',
+              'Կառավարում ներսից կամ դրսից՝ բռնակով',
+              'Չի պահանջում տարածք բացվող ընթացքի համար',
+            ],
+            en: [
+              'Max 2230×2630 mm (5.7 m²)',
+              'Operated from inside or outside via a handle rail',
+              'No swing clearance required',
+            ],
           },
           image: insektenPleatedHero,
           gallery: [insektenPleatedB],
@@ -1345,11 +1916,19 @@ export const warema: BrandCatalog = {
           description: {
             ru: 'Несъёмная рама для окон, которым не нужна раздвижная или рулонная сетка — круглогодичное решение, доступно и для нестандартных и скруглённых форм проёма.',
             hy: 'Ֆիքսված շրջանակ պատուհանների համար, որոնց չի պետք սահող կամ ռուլոնային ցանց՝ ամբողջ տարվա լուծում, հասանելի է նաև ոչ ստանդարտ և կլորացված բացվածքների համար։',
-            en: 'A fixed frame for windows that don\'t need a retractable or roller mesh — a year-round solution, also available for irregular and rounded opening shapes.',
+            en: "A fixed frame for windows that don't need a retractable or roller mesh — a year-round solution, also available for irregular and rounded opening shapes.",
           },
           specs: {
-            ru: ['Максимум 3000×3000 мм (4,5 м²)', 'Крепление на защёлках, шурупах или без сверления', 'Опциональный щёточный уплотнитель'],
-            hy: ['Առավելագույնը 3000×3000 մմ (4,5 մ²)', 'Ամրացում կողպեքներով, պտուտակներով կամ առանց հորատման', 'Հավելյալ խոզանակավոր կնիք'],
+            ru: [
+              'Максимум 3000×3000 мм (4,5 м²)',
+              'Крепление на защёлках, шурупах или без сверления',
+              'Опциональный щёточный уплотнитель',
+            ],
+            hy: [
+              'Առավելագույնը 3000×3000 մմ (4,5 մ²)',
+              'Ամրացում կողպեքներով, պտուտակներով կամ առանց հորատման',
+              'Հավելյալ խոզանակավոր կնիք',
+            ],
             en: ['Max 3000×3000 mm (4.5 m²)', 'Fixing by hooks, screws, or without drilling', 'Optional brush seal'],
           },
           image: insektenFixedHero,
@@ -1365,8 +1944,16 @@ export const warema: BrandCatalog = {
             en: 'A flat aluminium frame with stainless-steel mesh fits over an existing light-well grille — keeps insects, leaves and debris out of the basement while still letting light and air through.',
           },
           specs: {
-            ru: ['Максимум 1800×1000 мм', 'Сетка из нержавеющей стали', 'Плоская конструкция для решёток заподлицо с полом'],
-            hy: ['Առավելագույնը 1800×1000 մմ', 'Չժանգոտվող պողպատե ցանց', 'Հարթ կոնստրուկցիա հատակի հետ հավասար ցանցերի համար'],
+            ru: [
+              'Максимум 1800×1000 мм',
+              'Сетка из нержавеющей стали',
+              'Плоская конструкция для решёток заподлицо с полом',
+            ],
+            hy: [
+              'Առավելագույնը 1800×1000 մմ',
+              'Չժանգոտվող պողպատե ցանց',
+              'Հարթ կոնստրուկցիա հատակի հետ հավասար ցանցերի համար',
+            ],
             en: ['Max 1800×1000 mm', 'Stainless-steel mesh', 'Flat design for flush-floor grates'],
           },
           image: insektenLightwellHero,
@@ -1382,7 +1969,7 @@ export const warema: BrandCatalog = {
       intro: {
         ru: 'Радиоуправление, датчики и приложение объединяют все моторизованные системы WAREMA в единую сеть — от простого пульта до полноценной автоматизации с учётом солнца, ветра и времени суток.',
         hy: 'Ռադիոկառավարումը, սենսորները և հավելվածը WAREMA-ի բոլոր մոտորացված համակարգերը միավորում են մեկ ցանցում՝ պարզ կառավարիչից մինչև լիարժեք ավտոմատացում՝ հաշվի առնելով արևը, քամին և օրվա ժամանակը։',
-        en: 'Radio control, sensors and a smartphone app unite all of WAREMA\'s motorised systems into one network — from a simple remote to full automation driven by sun, wind and time of day.',
+        en: "Radio control, sensors and a smartphone app unite all of WAREMA's motorised systems into one network — from a simple remote to full automation driven by sun, wind and time of day.",
       },
       models: [
         {
@@ -1394,8 +1981,16 @@ export const warema: BrandCatalog = {
             en: 'App-based and voice (Alexa) control for awnings, roller shutters, blinds and patio roofs — sun-, temperature- and time-based automation with protective retraction in bad weather.',
           },
           specs: {
-            ru: ['Приложение iOS/Android + голосовое управление', 'Автоматика по солнцу/ветру/дождю/льду', 'Группировка устройств по комнатам'],
-            hy: ['iOS/Android հավելված + ձայնային կառավարում', 'Ավտոմատացում ըստ արև/քամի/անձրև/սառույց', 'Սարքերի խմբավորում ըստ սենյակների'],
+            ru: [
+              'Приложение iOS/Android + голосовое управление',
+              'Автоматика по солнцу/ветру/дождю/льду',
+              'Группировка устройств по комнатам',
+            ],
+            hy: [
+              'iOS/Android հավելված + ձայնային կառավարում',
+              'Ավտոմատացում ըստ արև/քամի/անձրև/սառույց',
+              'Սարքերի խմբավորում ըստ սենյակների',
+            ],
             en: ['iOS/Android app + voice control', 'Sun/wind/rain/ice-based automation', 'Room-based device grouping'],
           },
           image: smarthomeDevice,
@@ -1408,12 +2003,24 @@ export const warema: BrandCatalog = {
           description: {
             ru: 'Базовая двусторонняя радиоплатформа WAREMA — фундамент для подключения датчиков, пультов и сценариев.',
             hy: 'WAREMA-ի հիմնական երկկողմանի ռադիոպլատֆորմը՝ սենսորների, կառավարիչների և սցենարների միացման հիմքը։',
-            en: 'WAREMA\'s core bidirectional radio platform — the foundation for connecting sensors, remotes and automation scenes.',
+            en: "WAREMA's core bidirectional radio platform — the foundation for connecting sensors, remotes and automation scenes.",
           },
           specs: {
-            ru: ['Двусторонняя радиосвязь', 'Подходит для нового строительства и ретрофита', 'Расширяемая система датчиков'],
-            hy: ['Երկկողմանի ռադիոկապ', 'Հարմար է նոր շինարարության և ռետրոֆիտի համար', 'Ընդլայնվող սենսորային համակարգ'],
-            en: ['Bidirectional radio communication', 'Suitable for new builds and retrofits', 'Expandable sensor ecosystem'],
+            ru: [
+              'Двусторонняя радиосвязь',
+              'Подходит для нового строительства и ретрофита',
+              'Расширяемая система датчиков',
+            ],
+            hy: [
+              'Երկկողմանի ռադիոկապ',
+              'Հարմար է նոր շինարարության և ռետրոֆիտի համար',
+              'Ընդլայնվող սենսորային համակարգ',
+            ],
+            en: [
+              'Bidirectional radio communication',
+              'Suitable for new builds and retrofits',
+              'Expandable sensor ecosystem',
+            ],
           },
           image: smarthomeWms,
           gallery: [smarthomeWmsB],
@@ -1428,9 +2035,17 @@ export const warema: BrandCatalog = {
             en: 'A simple entry-level radio system — minimal setup with handheld and wall-mounted transmitters.',
           },
           specs: {
-            ru: ['Быстрая установка без специальных навыков', 'Ручные и настенные передатчики', 'Датчики солнца и ветра'],
+            ru: [
+              'Быстрая установка без специальных навыков',
+              'Ручные и настенные передатчики',
+              'Датчики солнца и ветра',
+            ],
             hy: ['Արագ տեղադրում առանց հատուկ հմտությունների', 'Ձեռքի և պատի հաղորդիչներ', 'Արև և քամու սենսորներ'],
-            en: ['Quick installation, no special skills needed', 'Handheld and wall transmitters', 'Sun and wind sensors'],
+            en: [
+              'Quick installation, no special skills needed',
+              'Handheld and wall transmitters',
+              'Sun and wind sensors',
+            ],
           },
           image: smarthomeEwfs,
           gallery: [smarthomeEwfsB],
@@ -1445,9 +2060,21 @@ export const warema: BrandCatalog = {
             en: 'A manufacturer-independent, modular smart-home hub — unites WAREMA WMS control with lighting, heating and other devices in one app using "if-then" automation rules.',
           },
           specs: {
-            ru: ['Белый Brain Cube + красный WMS Cube для WAREMA', 'Расширяется модулями Z-Wave, EnOcean и др.', 'Бесплатное приложение для iOS и Android'],
-            hy: ['Սպիտակ Brain Cube + կարմիր WMS Cube WAREMA-ի համար', 'Ընդլայնվում է Z-Wave, EnOcean և այլ մոդուլներով', 'Անվճար հավելված iOS և Android համար'],
-            en: ['White Brain Cube + red WMS Cube for WAREMA', 'Expandable with Z-Wave, EnOcean and other modules', 'Free iOS and Android app'],
+            ru: [
+              'Белый Brain Cube + красный WMS Cube для WAREMA',
+              'Расширяется модулями Z-Wave, EnOcean и др.',
+              'Бесплатное приложение для iOS и Android',
+            ],
+            hy: [
+              'Սպիտակ Brain Cube + կարմիր WMS Cube WAREMA-ի համար',
+              'Ընդլայնվում է Z-Wave, EnOcean և այլ մոդուլներով',
+              'Անվճար հավելված iOS և Android համար',
+            ],
+            en: [
+              'White Brain Cube + red WMS Cube for WAREMA',
+              'Expandable with Z-Wave, EnOcean and other modules',
+              'Free iOS and Android app',
+            ],
           },
           image: smarthomeHomeeHero,
           gallery: [smarthomeHomeeB],

@@ -14,7 +14,7 @@ const StatsBand: React.FC = () => {
             <Reveal
               key={item.label}
               delay={i * 90}
-              className="lamella-texture flex flex-col-reverse justify-end bg-ink py-10 pr-4 sm:px-6 md:py-14"
+              className="lamella-texture flex flex-col-reverse justify-end bg-ink py-8 pr-4 even:pl-5 sm:px-6 md:py-14"
             >
               <dt className="mt-4 max-w-[15rem] text-sm leading-relaxed text-ink-muted">{item.label}</dt>
               <dd className="font-display text-4xl leading-none text-gold sm:text-5xl lg:text-6xl">{item.value}</dd>

@@ -6,6 +6,7 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import PageHero from '@/components/PageHero';
 import ContactBlock from '@/components/ContactBlock';
+import BrandLogo from '@/components/brand/BrandLogo';
 import CategoryNav from '@/components/brand/CategoryNav';
 import CategorySection from '@/components/brand/CategorySection';
 import { useLanguage } from '@/i18n/LanguageContext';
@@ -21,9 +22,12 @@ const seoTitles: Record<string, string> = {
 };
 
 const seoDescriptions: Record<string, string> = {
-  warema: 'Официальный дилер WAREMA на Кавказе: наружные жалюзи, рольставни, маркизы Terrea и Perea, крыша Lamaxa, москитные сетки, умное управление WMS.',
-  hella: 'Официальный дилер HELLA на Кавказе: раффшторы ARB 80, рольставни, маркизы PAN 7040, биоклиматическая пергола VENTUR, умный дом ONYX.',
-  'silent-gliss': 'Официальный дилер Silent Gliss на Кавказе: электрокарнизы SG 5600, римские и рулонные шторы, панельные системы, приложение Move.',
+  warema:
+    'Официальный дилер WAREMA на Кавказе: наружные жалюзи, рольставни, маркизы Terrea и Perea, крыша Lamaxa, москитные сетки, умное управление WMS.',
+  hella:
+    'Официальный дилер HELLA на Кавказе: раффшторы ARB 80, рольставни, маркизы PAN 7040, биоклиматическая пергола VENTUR, умный дом ONYX.',
+  'silent-gliss':
+    'Официальный дилер Silent Gliss на Кавказе: электрокарнизы SG 5600, римские и рулонные шторы, панельные системы, приложение Move.',
 };
 
 const BrandDetail: React.FC = () => {
@@ -61,10 +65,13 @@ const BrandDetail: React.FC = () => {
           }
         >
           <div className="flex flex-wrap items-center gap-5">
-            <span className="flex h-12 items-center bg-background/95 px-4">
-              <img src={catalog.logo} alt={`${catalog.name} logo`} className="h-6 w-auto object-contain" />
-            </span>
-            <a href={catalog.siteUrl} target="_blank" rel="noopener noreferrer" className="btn btn-outline-light h-11 px-5">
+            <BrandLogo brand={catalog.slug} plate className="text-[1.0625rem]" />
+            <a
+              href={catalog.siteUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn btn-outline-light h-11 px-5"
+            >
               {t('brandPage.officialSite')} <ArrowUpRight size={15} strokeWidth={1.5} />
             </a>
           </div>
@@ -97,8 +104,7 @@ const BrandDetail: React.FC = () => {
                     to={`/solutions/${slug}`}
                     className="inline-flex items-center gap-3 border border-border px-4 py-2.5 text-sm text-foreground transition-colors hover:border-foreground/40 hover:bg-sand"
                   >
-                    <img src={other.logo} alt="" className="h-4 w-auto object-contain" />
-                    {other.name}
+                    <BrandLogo brand={other.slug} className="h-9 text-[0.9375rem]" />
                   </Link>
                 );
               })}

@@ -4,6 +4,7 @@ import { ArrowRight, ArrowUpRight, Check } from 'lucide-react';
 import type { BrandCatalog, ProductModel } from '@/data/products/types';
 import { useLanguage } from '@/i18n/LanguageContext';
 import { cn } from '@/lib/utils';
+import BrandLogo from './BrandLogo';
 import ProductImage from '@/components/ProductImage';
 
 interface FeaturedModelBlockProps {
@@ -21,7 +22,7 @@ const FeaturedModelBlock: React.FC<FeaturedModelBlockProps> = ({ brand, model, k
   return (
     <section className="grid grid-cols-1 gap-10 border-y border-border py-12 lg:grid-cols-2 lg:gap-16 lg:py-16">
       <div>
-        <div className="relative aspect-[4/3] overflow-hidden bg-sand">
+        <div className="relative aspect-[4/3] overflow-hidden studio">
           <ProductImage src={images[active]} alt={model.name} loading="eager" />
         </div>
         {images.length > 1 && (
@@ -47,7 +48,7 @@ const FeaturedModelBlock: React.FC<FeaturedModelBlockProps> = ({ brand, model, k
 
       <div className="flex flex-col justify-center">
         <div className="mb-6 flex flex-wrap items-center gap-4">
-          <img src={brand.logo} alt={brand.name} className="h-6 w-auto object-contain" />
+          <BrandLogo brand={brand.slug} className="text-[1.375rem]" />
           <span className="bg-ink px-2.5 py-1 text-[0.625rem] font-medium uppercase tracking-[0.16em] text-gold">
             {t('brandPage.bestseller')}
           </span>

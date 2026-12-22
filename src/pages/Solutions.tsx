@@ -7,6 +7,7 @@ import Footer from '@/components/Footer';
 import PageHero from '@/components/PageHero';
 import SectionHeading from '@/components/SectionHeading';
 import Reveal from '@/components/Reveal';
+import BrandLogo from '@/components/brand/BrandLogo';
 import { useLanguage } from '@/i18n/LanguageContext';
 import { brandCatalogs, unifiedCategories } from '@/data/products';
 import { brandVisuals, pageHeroes } from '@/data/siteImages';
@@ -57,14 +58,13 @@ const Solutions: React.FC = () => {
                           decoding="async"
                           className="h-full w-full object-cover transition-transform [transition-duration:1400ms] ease-out-expo group-hover:scale-105"
                         />
-                        <div aria-hidden className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-ink/70 to-transparent" />
-                        <div className="absolute bottom-4 left-4 flex gap-2">
-                          {brandLogos.map((brand) => (
-                            <span key={brand.slug} className="flex h-7 items-center bg-background/95 px-2">
-                              <img src={brand.logo} alt={brand.name} className="h-3 w-auto object-contain" />
-                            </span>
-                          ))}
-                        </div>
+                        <div
+                          aria-hidden
+                          className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-ink/70 to-transparent"
+                        />
+                        <p className="absolute inset-x-5 bottom-4 text-sm font-medium text-white">
+                          {brandLogos.map((brand) => brand.name).join(' · ')}
+                        </p>
                       </div>
                       <h2 className="display-3 mt-6 text-foreground">{category.name[lang]}</h2>
                       <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{category.description[lang]}</p>
@@ -90,7 +90,6 @@ const Solutions: React.FC = () => {
 
             <div className="mt-12 grid grid-cols-1 gap-6 md:mt-16 md:grid-cols-3">
               {brands.map((brand, i) => {
-                const catalog = brandCatalogs[brand.slug];
                 return (
                   <Reveal key={brand.slug} delay={i * 100}>
                     <Link to={`/solutions/${brand.slug}`} className="group block">
@@ -103,9 +102,7 @@ const Solutions: React.FC = () => {
                           className="h-full w-full object-cover transition-transform [transition-duration:1400ms] ease-out-expo group-hover:scale-105"
                         />
                         <div aria-hidden className="absolute inset-0 bg-ink/25" />
-                        <span className="absolute bottom-4 left-4 flex h-11 items-center bg-background/95 px-4">
-                          <img src={catalog?.logo} alt={brand.name} className="h-5 w-auto object-contain" />
-                        </span>
+                        <BrandLogo brand={brand.slug} plate className="absolute bottom-4 left-4 text-[1.0625rem]" />
                       </div>
                       <span className="link-arrow mt-5 text-gold">
                         {t('solutions.visitCatalog')} <ArrowRight size={13} />

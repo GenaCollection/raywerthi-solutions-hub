@@ -9,9 +9,7 @@ import StatsBand from '@/components/StatsBand';
 import Reveal from '@/components/Reveal';
 import { useLanguage } from '@/i18n/LanguageContext';
 import { pageHeroes } from '@/data/siteImages';
-import hellaLogo from '@/assets/brands/hella-logo.svg';
-import waremaLogo from '@/assets/brands/warema-logo.svg';
-import silentglissLogo from '@/assets/brands/silentgliss-logo.svg';
+import BrandLogo from '@/components/brand/BrandLogo';
 import whoWeAreImg from '@/assets/products/warema/terrea-k55-red-house.jpg';
 import partnershipImg from '@/assets/products/silentgliss/sg5600-black-finish.jpg';
 import geographyImg from '@/assets/products/warema/perea-p70-lakeside.jpg';
@@ -25,10 +23,10 @@ const sections = [
 ];
 
 const partners = [
-  { name: 'HELLA', slug: 'hella', logo: hellaLogo },
-  { name: 'WAREMA', slug: 'warema', logo: waremaLogo },
-  { name: 'Silent Gliss', slug: 'silent-gliss', logo: silentglissLogo },
-];
+  { name: 'HELLA', slug: 'hella' },
+  { name: 'WAREMA', slug: 'warema' },
+  { name: 'Silent Gliss', slug: 'silent-gliss' },
+] as const;
 
 const About: React.FC = () => {
   const { t } = useLanguage();
@@ -57,10 +55,7 @@ const About: React.FC = () => {
           <div className="container-site flex flex-col gap-20 md:gap-28">
             {sections.map((section, i) => (
               <div key={section.key} className="grid items-center gap-10 lg:grid-cols-12 lg:gap-16">
-                <Reveal
-                  variant="slats"
-                  className={i % 2 === 0 ? 'lg:col-span-6' : 'lg:col-span-6 lg:order-last'}
-                >
+                <Reveal variant="slats" className={i % 2 === 0 ? 'lg:col-span-6' : 'lg:col-span-6 lg:order-last'}>
                   <div className="aspect-[4/3] overflow-hidden bg-sand">
                     <img
                       src={section.image}
@@ -89,9 +84,9 @@ const About: React.FC = () => {
                 <Reveal key={partner.slug} delay={i * 90}>
                   <Link
                     to={`/solutions/${partner.slug}`}
-                    className="group flex h-32 flex-col items-center justify-center gap-4 border border-border bg-background transition-colors hover:border-foreground/30"
+                    className="group flex h-40 flex-col items-center justify-center gap-4 border border-border bg-background transition-colors hover:border-foreground/30"
                   >
-                    <img src={partner.logo} alt={partner.name} className="h-7 w-auto object-contain" />
+                    <BrandLogo brand={partner.slug} className="h-14 text-[1.375rem]" />
                     <span className="link-arrow text-primary">
                       {t('brands.viewCatalog')} <ArrowRight size={13} />
                     </span>

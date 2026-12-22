@@ -5,6 +5,7 @@ import SEO from '@/components/SEO';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import PageHero from '@/components/PageHero';
+import BrandLogo from '@/components/brand/BrandLogo';
 import ContactBlock from '@/components/ContactBlock';
 import BrandGroup from '@/components/brand/BrandGroup';
 import FeaturedModelBlock from '@/components/brand/FeaturedModelBlock';
@@ -90,9 +91,7 @@ const CategoryDetail: React.FC = () => {
               {t('categoryPage.availableFrom')}
             </span>
             {uniqueBrands.map((brand) => (
-              <span key={brand.slug} className="flex h-10 items-center bg-background/95 px-3.5">
-                <img src={brand.logo} alt={brand.name} className="h-4 w-auto object-contain" />
-              </span>
+              <BrandLogo key={brand.slug} brand={brand.slug} plate className="text-[1.0625rem]" />
             ))}
           </div>
         </PageHero>

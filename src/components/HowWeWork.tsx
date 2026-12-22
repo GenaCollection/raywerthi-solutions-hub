@@ -13,15 +13,21 @@ const HowWeWork: React.FC = () => {
       <div className="container-site">
         <SectionHeading eyebrow={t('howWeWork.eyebrow')} title={t('howWeWork.title')} />
 
-        <ol className="mt-14 grid gap-12 sm:grid-cols-2 md:mt-20 lg:grid-cols-4 lg:gap-0">
+        <ol className="mt-10 grid gap-x-10 gap-y-8 sm:grid-cols-2 md:mt-16 lg:grid-cols-4 lg:gap-0">
           {steps.map((n, i) => (
-            <Reveal as="li" key={n} delay={i * 110} className="lg:pr-10">
+            <Reveal as="li" key={n} delay={i * 110} className="grid grid-cols-[4rem_1fr] sm:block lg:pr-10">
               <div className="flex items-center gap-5">
-                <span className="font-display text-6xl leading-none text-primary md:text-7xl">0{n}</span>
-                <span aria-hidden className="h-px flex-1 bg-foreground/15" />
+                <span className="font-display text-4xl leading-none text-primary sm:text-6xl md:text-7xl">0{n}</span>
+                <span aria-hidden className="hidden h-px flex-1 bg-foreground/15 sm:block" />
               </div>
-              <h3 className="mt-6 text-lg font-semibold text-foreground">{t(`howWeWork.step${n}title`)}</h3>
-              <p className="mt-2 max-w-xs text-sm leading-relaxed text-muted-foreground">{t(`howWeWork.step${n}desc`)}</p>
+              <div>
+                <h3 className="text-lg sm:mt-6 text-lg font-semibold text-foreground">
+                  {t(`howWeWork.step${n}title`)}
+                </h3>
+                <p className="mt-2 max-w-xs text-sm leading-relaxed text-muted-foreground">
+                  {t(`howWeWork.step${n}desc`)}
+                </p>
+              </div>
             </Reveal>
           ))}
         </ol>

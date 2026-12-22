@@ -8,6 +8,12 @@
   initial-value: 0px;
 }
 
+@property --open {
+  syntax: '<number>';
+  inherits: true;
+  initial-value: 0.82;
+}
+
 @layer base {
   :root {
     --background: 40 33% 97%;
@@ -95,7 +101,7 @@
   }
 
   .section-padding {
-    @apply py-20 md:py-28 lg:py-32;
+    @apply py-14 md:py-28 lg:py-32;
   }
 
   .eyebrow {
@@ -122,6 +128,16 @@
   :lang(hy) .display-2,
   :lang(hy) .display-3 {
     @apply tracking-normal leading-[1.14];
+  }
+
+  /* Sits beside the window rather than over it, so it is sized to a column, not the viewport. */
+  .hero-title {
+    @apply font-display font-medium leading-[1.02] tracking-[-0.015em];
+    font-size: clamp(2.5rem, 4.1vw, 4.5rem);
+  }
+  :lang(hy) .hero-title {
+    @apply tracking-normal leading-[1.16];
+    font-size: clamp(2rem, 3.1vw, 3.25rem);
   }
 
   .lede {
@@ -173,17 +189,172 @@
   }
 }
 
+/* Venetian blind: every slat and the light it throws follow one inherited value, --open. */
+@layer components {
+  .blinds-scene {
+    transition: --open 0.75s cubic-bezier(0.65, 0, 0.35, 1);
+  }
+  .blinds-live {
+    transition: none;
+  }
+
+  .blinds {
+    @apply pointer-events-none absolute inset-0 flex flex-col;
+    background: hsl(214 30% 9% / calc((1 - var(--open)) * 0.35));
+  }
+  .blinds-row {
+    @apply relative block min-h-0 flex-1;
+    perspective: 700px;
+  }
+  .blinds-slat {
+    @apply absolute -inset-x-[4%] -bottom-[5%] -top-[5%];
+    background: linear-gradient(to bottom, hsl(40 24% 80%), hsl(42 38% 95%) 22%, hsl(40 28% 88%) 68%, hsl(36 16% 66%));
+    box-shadow: 0 2px 5px hsl(214 30% 9% / 0.22);
+    transform: rotateX(calc(var(--open) * -87deg));
+  }
+  .blinds-cord {
+    @apply absolute inset-y-0 w-px;
+    background: hsl(40 20% 92% / 0.8);
+    box-shadow: 1px 0 1px hsl(214 30% 9% / 0.25);
+  }
+
+  /* Sunlight falling into the room, in bands that widen as the slats open. */
+  .blinds-glow {
+    @apply pointer-events-none absolute inset-0 -z-10;
+    background: hsl(38 22% 88%);
+  }
+  .blinds-glow::before,
+  .blinds-glow::after {
+    content: '';
+    @apply absolute inset-0;
+  }
+  .blinds-glow::before {
+    background: linear-gradient(100deg, hsl(40 40% 97%), hsl(42 70% 94%));
+    opacity: var(--open);
+  }
+  .blinds-glow::after {
+    inset: -30% 0;
+    background: repeating-linear-gradient(
+      to bottom,
+      hsl(42 100% 99%) 0 calc(var(--open) * 40px),
+      transparent calc(var(--open) * 40px + 5px) 58px
+    );
+    opacity: calc(0.25 + var(--open) * 0.65);
+    transform: skewY(14deg);
+    -webkit-mask-image: linear-gradient(to left, #000 45%, transparent 92%);
+    mask-image: linear-gradient(to left, #000 45%, transparent 92%);
+  }
+
+  /* The hovered or focused panel takes the larger share of the row. */
+  @media (min-width: 768px) {
+    .task-panel {
+      flex: 1 1 0%;
+      transition: flex-grow 0.9s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .task-panel-lead,
+    .task-panel:hover,
+    .task-panel:focus-within {
+      flex-grow: 1.7;
+    }
+    .task-panel-lead:has(~ .task-panel:hover),
+    .task-panel-lead:has(~ .task-panel:focus-within) {
+      flex-grow: 1;
+    }
+  }
+
+  .pin-stage {
+    position: relative;
+  }
+  /* Pinned only where the whole panel fits; elsewhere it scrolls normally and animates in passing. */
+  @media (min-width: 1024px) and (min-height: 700px) and (prefers-reduced-motion: no-preference) {
+    .pin-scene {
+      height: 230vh;
+    }
+    .pin-stage {
+      position: sticky;
+      top: 0;
+      min-height: 100vh;
+    }
+  }
+
+  .pergola-sky {
+    @apply pointer-events-none absolute inset-0;
+    background: radial-gradient(ellipse 70% 80% at 68% 40%, hsl(43 85% 88%), transparent);
+  }
+
+  .range {
+    @apply h-9 w-full min-w-0 cursor-pointer appearance-none bg-transparent focus-visible:outline-none;
+    --track: hsl(0 0% 100% / 0.3);
+    --thumb: hsl(var(--gold));
+    --halo: hsl(var(--gold) / 0.35);
+  }
+  .range-light {
+    --track: hsl(var(--foreground) / 0.25);
+    --thumb: hsl(var(--primary));
+    --halo: hsl(var(--primary) / 0.25);
+  }
+  .range::-webkit-slider-runnable-track {
+    height: 2px;
+    background: var(--track);
+  }
+  .range::-moz-range-track {
+    height: 2px;
+    background: var(--track);
+  }
+  .range::-webkit-slider-thumb {
+    appearance: none;
+    width: 22px;
+    height: 22px;
+    margin-top: -10px;
+    border-radius: 50%;
+    background: var(--thumb);
+    transition: box-shadow 0.2s;
+  }
+  .range::-moz-range-thumb {
+    width: 22px;
+    height: 22px;
+    border: 0;
+    border-radius: 50%;
+    background: var(--thumb);
+    transition: box-shadow 0.2s;
+  }
+  .range:hover::-webkit-slider-thumb,
+  .range:focus-visible::-webkit-slider-thumb {
+    box-shadow: 0 0 0 7px var(--halo);
+  }
+  .range:hover::-moz-range-thumb,
+  .range:focus-visible::-moz-range-thumb {
+    box-shadow: 0 0 0 7px var(--halo);
+  }
+}
+
 @layer utilities {
+  /* One backdrop for every manufacturer render; photos simply cover it. */
+  .studio {
+    background: radial-gradient(ellipse 75% 60% at 50% 45%, hsl(40 40% 98%), hsl(38 24% 91%));
+  }
+
   .lamella-texture {
     background-image: repeating-linear-gradient(to bottom, hsl(0 0% 100% / 0.035) 0 1px, transparent 1px 14px);
   }
 
   /* Strong enough to keep white text readable over the brightest product photos. */
   .scrim-bottom {
-    background-image: linear-gradient(to top, hsl(var(--ink) / 0.95), hsl(var(--ink) / 0.7) 32%, hsl(var(--ink) / 0.25) 62%, hsl(var(--ink) / 0.12));
+    background-image: linear-gradient(
+      to top,
+      hsl(var(--ink) / 0.95),
+      hsl(var(--ink) / 0.7) 32%,
+      hsl(var(--ink) / 0.25) 62%,
+      hsl(var(--ink) / 0.12)
+    );
   }
   .scrim-left {
-    background-image: linear-gradient(to right, hsl(var(--ink) / 0.86), hsl(var(--ink) / 0.5) 45%, hsl(var(--ink) / 0.15));
+    background-image: linear-gradient(
+      to right,
+      hsl(var(--ink) / 0.86),
+      hsl(var(--ink) / 0.5) 45%,
+      hsl(var(--ink) / 0.15)
+    );
   }
 
   .no-scrollbar {
@@ -234,4 +405,21 @@
 
 .reveal-slats.reveal-in {
   animation: slats-open 1.3s cubic-bezier(0.65, 0, 0.35, 1) both;
+}
+
+@keyframes blinds-intro {
+  from {
+    --open: 0.03;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .blinds-intro {
+    animation: blinds-intro 1.9s 0.25s cubic-bezier(0.65, 0, 0.35, 1) backwards;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .blinds-scene {
+    transition: none;
+  }
 }

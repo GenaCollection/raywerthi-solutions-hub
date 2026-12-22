@@ -7,20 +7,14 @@ import { cn } from '@/lib/utils';
 import SectionHeading from './SectionHeading';
 import Reveal from './Reveal';
 
-const tileLayout = [
-  'aspect-[16/11] sm:col-span-2 lg:col-span-7 lg:row-span-2 lg:aspect-auto',
-  'aspect-[4/3] lg:col-span-5',
-  'aspect-[4/3] lg:col-span-5',
-  'aspect-[4/3] lg:col-span-4',
-  'aspect-[4/3] lg:col-span-4',
-  'aspect-[4/3] lg:col-span-4',
-];
+// A swipeable strip up to `lg`, then a three-photo composition.
+const tileLayout = ['lg:col-span-7 lg:row-span-2', 'lg:col-span-5', 'lg:col-span-5'];
 
 const PortfolioPreview: React.FC = () => {
   const { t } = useLanguage();
 
   return (
-    <section className="section-padding bg-sand">
+    <section className="section-padding">
       <div className="container-site">
         <SectionHeading
           eyebrow={t('portfolioPreview.eyebrow')}
@@ -33,14 +27,17 @@ const PortfolioPreview: React.FC = () => {
           }
         />
 
-        <div className="mt-12 grid gap-4 sm:grid-cols-2 md:mt-16 lg:grid-cols-12 lg:gap-5">
+        <div className="no-scrollbar -mx-5 mt-10 flex snap-x snap-mandatory scroll-px-5 gap-4 overflow-x-auto px-5 md:-mx-10 md:mt-14 md:scroll-px-10 md:px-10 lg:mx-0 lg:grid lg:h-[42rem] lg:grid-cols-12 lg:grid-rows-2 lg:gap-5 lg:overflow-visible lg:px-0">
           {inspiration.map((item, i) => (
             <Reveal
               as="figure"
               key={item.src}
               variant="slats"
               delay={(i % 3) * 110}
-              className={cn('group relative overflow-hidden rounded-sm bg-background', tileLayout[i])}
+              className={cn(
+                'group relative aspect-[4/3] w-[82%] shrink-0 snap-start overflow-hidden rounded-sm bg-background sm:w-[46%] lg:aspect-auto lg:w-auto',
+                tileLayout[i] ?? 'lg:hidden',
+              )}
             >
               <img
                 src={item.src}

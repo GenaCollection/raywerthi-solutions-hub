@@ -41,9 +41,9 @@ const ModelCard: React.FC<ModelCardProps> = ({ model, fallbackImage, solutionNam
   const quoteHref = `/contacts?solution=${encodeURIComponent(solutionName)}&model=${encodeURIComponent(activeVariant ? model.name + ' (' + activeVariant.label + ')' : model.name)}`;
 
   return (
-    <article className="group flex flex-col border border-border bg-card transition-colors hover:border-foreground/30">
+    <article className="group flex h-full flex-col border border-border bg-card transition-colors hover:border-foreground/30">
       <div
-        className="relative aspect-[4/3] overflow-hidden bg-sand"
+        className="relative aspect-[4/3] overflow-hidden studio"
         onMouseEnter={() => setHovered(true)}
         onMouseLeave={() => setHovered(false)}
       >
@@ -57,7 +57,10 @@ const ModelCard: React.FC<ModelCardProps> = ({ model, fallbackImage, solutionNam
             key={src}
             src={src}
             alt={model.name}
-            className={cn('absolute inset-0 transition-opacity duration-700', i === activeIndex ? 'opacity-100' : 'opacity-0')}
+            className={cn(
+              'absolute inset-0 transition-opacity duration-700',
+              i === activeIndex ? 'opacity-100' : 'opacity-0',
+            )}
           />
         ))}
         {images.length > 1 && (

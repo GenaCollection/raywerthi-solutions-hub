@@ -4,6 +4,8 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import HeroSection from '@/components/HeroSection';
 import StatsBand from '@/components/StatsBand';
+import ShadeSection from '@/components/home/ShadeSection';
+import PergolaSection from '@/components/home/PergolaSection';
 import TasksSection from '@/components/TasksSection';
 import FlagshipsSection from '@/components/FlagshipsSection';
 import BrandsSection from '@/components/BrandsSection';
@@ -22,15 +24,17 @@ const Index: React.FC = () => {
         canonicalUrl="https://raywerthi.com/"
       />
 
-      <Header overlay />
+      <Header />
       <main>
         <HeroSection />
         <StatsBand />
+        <ShadeSection />
         <TasksSection />
+        <PergolaSection />
         <FlagshipsSection />
         <BrandsSection />
-        <HowWeWork />
         <AdvantagesSection />
+        <HowWeWork />
         <PortfolioPreview />
         <ContactBlock />
       </main>

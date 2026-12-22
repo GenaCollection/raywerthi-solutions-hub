@@ -18,14 +18,42 @@ export const translations: Record<Language, Record<string, TranslationValue>> = 
     hero: {
       eyebrow: 'Официальный представитель HELLA · WAREMA · Silent Gliss',
       title: 'Премиальные солнцезащитные системы на Кавказе',
-      subtitle: 'Подбор, замер, поставка и монтаж солнцезащиты и шторных систем — в Армении, Грузии и по всему Кавказу.',
+      subtitle:
+        'Подбор, замер, поставка и монтаж солнцезащиты и шторных систем — в Армении, Грузии и по всему Кавказу.',
       cta: 'Подобрать решение',
       ctaSecondary: 'Связаться с нами',
       pictured: 'На фото',
       pause: 'Остановить слайдшоу',
       play: 'Запустить слайдшоу',
       slide: 'Слайд',
-      scroll: 'Листайте',
+      tilt: 'Наклон ламелей',
+      tiltHint: 'Двигайте ползунок, чтобы повернуть ламели',
+    },
+    shade: {
+      eyebrow: 'Свет под контролем',
+      title: 'Опустите штору',
+      text: 'Римская штора Silent Gliss смягчает солнце и закрывает комнату от взглядов. Потяните её вниз и посмотрите, как меняется свет.',
+      control: 'Положение шторы',
+      raised: 'Поднята',
+      lowered: 'Опущена',
+      link: 'Римские и рулонные шторы',
+      alt: 'Ванная комната с римской шторой Silent Gliss 2355 на окне',
+    },
+    pergola: {
+      title: 'Крыша, которая открывается солнцу',
+      alt: 'Схема перголы с поворотными ламелями над террасой: ламели открываются, и на пол падают полосы света',
+      note: 'Схематичное изображение. Конфигурация подбирается под проект.',
+      link: 'Перголы и крыши',
+      stages: [
+        { title: 'Ламели закрыты', text: 'Сплошная тень над террасой в самые жаркие часы.' },
+        { title: 'Ламели повёрнуты', text: 'Свет проходит полосами, а угол вы выбираете сами.' },
+        { title: 'Ламели открыты', text: 'Над террасой снова небо, солнце доходит до пола.' },
+      ],
+      facts: [
+        { value: 'до 4750 × 6330 мм', label: 'максимальный размер' },
+        { value: 'Пульт или смартфон', label: 'радио- или смарт-управление' },
+        { value: 'LED и обогрев', label: 'по желанию' },
+      ],
     },
     stats: {
       label: 'RayWerThi в цифрах',
@@ -56,9 +84,12 @@ export const translations: Record<Language, Record<string, TranslationValue>> = 
       eyebrow: 'Официальное партнёрство',
       title: 'Бренды, с которыми мы работаем',
       origin: { hella: 'Австрия', warema: 'Германия', silentgliss: 'Швейцария' },
-      hella: 'Европейский производитель солнцезащитных и погодозащитных систем: жалюзи, роллставни, маркизы, фасадные системы и умное управление.',
-      warema: 'Решения для фасадов, окон и открытых пространств: наружные жалюзи, текстильные экраны, роллставни, маркизы, перголы, солнцезащитные паруса и системы управления.',
-      silentgliss: 'Премиальные интерьерные карнизы, шторы, рулонные и другие текстильные решения для дизайна интерьеров.',
+      hella:
+        'Европейский производитель солнцезащитных и погодозащитных систем: жалюзи, роллставни, маркизы, фасадные системы и умное управление.',
+      warema:
+        'Решения для фасадов, окон и открытых пространств: наружные жалюзи, текстильные экраны, роллставни, маркизы, перголы, солнцезащитные паруса и системы управления.',
+      silentgliss:
+        'Премиальные интерьерные карнизы, шторы, рулонные и другие текстильные решения для дизайна интерьеров.',
       visitSite: 'Смотреть официальный сайт',
       viewCatalog: 'Каталог продукции',
     },
@@ -66,9 +97,11 @@ export const translations: Record<Language, Record<string, TranslationValue>> = 
       backToSolutions: 'Все решения',
       officialSite: 'Официальный сайт бренда',
       rangeTitle: 'Ассортимент продукции',
-      rangeSubtitle: 'Ниже — основные категории и модели, которые мы поставляем и устанавливаем. Точную конфигурацию, ткани и цвета подберём индивидуально под ваш проект.',
+      rangeSubtitle:
+        'Ниже — основные категории и модели, которые мы поставляем и устанавливаем. Точную конфигурацию, ткани и цвета подберём индивидуально под ваш проект.',
       ctaTitle: 'Подобрали решение? Оформим замер',
-      ctaSubtitle: 'Расскажите, какая продукция вас заинтересовала — предложим оптимальную конфигурацию и рассчитаем стоимость.',
+      ctaSubtitle:
+        'Расскажите, какая продукция вас заинтересовала — предложим оптимальную конфигурацию и рассчитаем стоимость.',
       ctaButton: 'Оставить заявку',
       otherBrands: 'Другие бренды',
       sourceLink: 'Подробнее на сайте бренда',
@@ -113,7 +146,8 @@ export const translations: Record<Language, Record<string, TranslationValue>> = 
     portfolioPreview: {
       eyebrow: 'Вдохновение',
       title: 'Как это выглядит в жизни',
-      subtitle: 'Системы HELLA, WAREMA и Silent Gliss в интерьерах и на фасадах. Фотографии наших объектов появятся здесь совсем скоро.',
+      subtitle:
+        'Системы HELLA, WAREMA и Silent Gliss в интерьерах и на фасадах. Фотографии наших объектов появятся здесь совсем скоро.',
       viewAll: 'Смотреть все проекты',
       photoCredit: 'Фото производителя',
     },
@@ -153,13 +187,29 @@ export const translations: Record<Language, Record<string, TranslationValue>> = 
       subtitle: 'Полный цикл работ — от подбора до сервиса',
       step: 'Этап',
       warrantyTitle: 'Гарантия от 6 месяцев до 2 лет',
-      warrantyText: 'Срок гарантии зависит от продукта. После её окончания мы продолжаем обслуживать ваши системы: регулировка, ремонт и замена комплектующих.',
+      warrantyText:
+        'Срок гарантии зависит от продукта. После её окончания мы продолжаем обслуживать ваши системы: регулировка, ремонт и замена комплектующих.',
       items: {
-        selection: { title: 'Подбор решения', desc: 'Консультация с учётом архитектуры, угла падения света и ваших задач. Поможем выбрать оптимальный тип солнцезащиты и бренд специально под ваш проект.' },
-        measurement: { title: 'Профессиональный выезд и замеры', desc: 'Наши специалисты выезжают на объект по всему Кавказу, включая Армению и Грузию, для точных замеров и оценки условий установки.' },
-        delivery: { title: 'Поставка и логистика', desc: 'Заказываем системы напрямую у производителей — HELLA, WAREMA и Silent Gliss. Обеспечиваем надёжную доставку до объекта в любой регион Кавказа, включая Грузию.' },
-        installation: { title: 'Монтаж и пусконаладка', desc: 'Профессиональный монтаж сертифицированными специалистами. Настройка автоматики, датчиков и интеграция с системой умного дома.' },
-        support: { title: 'Сервис и поддержка', desc: 'Гарантийное и постгарантийное обслуживание. Регулировка, ремонт и замена комплектующих. Всегда на связи для наших клиентов.' },
+        selection: {
+          title: 'Подбор решения',
+          desc: 'Консультация с учётом архитектуры, угла падения света и ваших задач. Поможем выбрать оптимальный тип солнцезащиты и бренд специально под ваш проект.',
+        },
+        measurement: {
+          title: 'Профессиональный выезд и замеры',
+          desc: 'Наши специалисты выезжают на объект по всему Кавказу, включая Армению и Грузию, для точных замеров и оценки условий установки.',
+        },
+        delivery: {
+          title: 'Поставка и логистика',
+          desc: 'Заказываем системы напрямую у производителей — HELLA, WAREMA и Silent Gliss. Обеспечиваем надёжную доставку до объекта в любой регион Кавказа, включая Грузию.',
+        },
+        installation: {
+          title: 'Монтаж и пусконаладка',
+          desc: 'Профессиональный монтаж сертифицированными специалистами. Настройка автоматики, датчиков и интеграция с системой умного дома.',
+        },
+        support: {
+          title: 'Сервис и поддержка',
+          desc: 'Гарантийное и постгарантийное обслуживание. Регулировка, ремонт и замена комплектующих. Всегда на связи для наших клиентов.',
+        },
       },
     },
     about: {
@@ -167,10 +217,22 @@ export const translations: Record<Language, Record<string, TranslationValue>> = 
       title: 'О компании',
       lede: 'Более 20 лет мы создаём комфорт света и тени в домах, квартирах и офисах Кавказа — за плечами более 350 реализованных объектов.',
       partnersTitle: 'Наши партнёры',
-      whoWeAre: { title: 'Кто мы', text: 'RayWerThi работает на рынке солнцезащитных систем Кавказа с начала 2000-х годов и реализовала более 350 объектов — от частных домов и квартир до офисов и коммерческих зданий. Официальное партнёрство с ведущими европейскими производителями и команда квалифицированных монтажников позволяют нам реализовывать проекты любой сложности, в том числе в Грузии.' },
-      partnership: { title: 'Официальное представительство', text: 'RayWerThi является официальным представителем HELLA, WAREMA и Silent Gliss в Армении и работает по всему Кавказу. Мы работаем напрямую с производителями, что гарантирует подлинность продукции, актуальные технические решения и конкурентные условия для наших клиентов, включая успешные проекты в Грузии.' },
-      geography: { title: 'География', text: 'Мы работаем по всему Кавказу: Армения, Грузия и другие страны региона. Реализуем решения как для небольших частных домов, так и для крупных объектов.' },
-      values: { title: 'Наши ценности', text: 'Наша миссия — предлагать солнцезащитное оборудование неизменно высокого качества, которое решает самые сложные интерьерные задачи. Мы создаём премиальную культуру комфорта, обеспечивая индивидуальный подход, безупречный сервис и гарантию на каждую систему — решения, которые соответствуют вашему видению и служат долгие годы.' },
+      whoWeAre: {
+        title: 'Кто мы',
+        text: 'RayWerThi работает на рынке солнцезащитных систем Кавказа с начала 2000-х годов и реализовала более 350 объектов — от частных домов и квартир до офисов и коммерческих зданий. Официальное партнёрство с ведущими европейскими производителями и команда квалифицированных монтажников позволяют нам реализовывать проекты любой сложности, в том числе в Грузии.',
+      },
+      partnership: {
+        title: 'Официальное представительство',
+        text: 'RayWerThi является официальным представителем HELLA, WAREMA и Silent Gliss в Армении и работает по всему Кавказу. Мы работаем напрямую с производителями, что гарантирует подлинность продукции, актуальные технические решения и конкурентные условия для наших клиентов, включая успешные проекты в Грузии.',
+      },
+      geography: {
+        title: 'География',
+        text: 'Мы работаем по всему Кавказу: Армения, Грузия и другие страны региона. Реализуем решения как для небольших частных домов, так и для крупных объектов.',
+      },
+      values: {
+        title: 'Наши ценности',
+        text: 'Наша миссия — предлагать солнцезащитное оборудование неизменно высокого качества, которое решает самые сложные интерьерные задачи. Мы создаём премиальную культуру комфорта, обеспечивая индивидуальный подход, безупречный сервис и гарантию на каждую систему — решения, которые соответствуют вашему видению и служат долгие годы.',
+      },
     },
     portfolio: {
       eyebrow: 'Проекты',
@@ -180,14 +242,38 @@ export const translations: Record<Language, Record<string, TranslationValue>> = 
       filterAll: 'Все',
       filters: { house: 'Частный дом', terrace: 'Терраса', office: 'Офис', facade: 'Фасад', interior: 'Интерьер' },
       projects: [
-        { name: 'Вилла в Цахкадзоре', location: 'Цахкадзор', type: 'house', solution: 'Наружные жалюзи', brands: 'HELLA' },
+        {
+          name: 'Вилла в Цахкадзоре',
+          location: 'Цахкадзор',
+          type: 'house',
+          solution: 'Наружные жалюзи',
+          brands: 'HELLA',
+        },
         { name: 'Терраса ресторана', location: 'Ереван', type: 'terrace', solution: 'Маркиза', brands: 'WAREMA' },
         { name: 'Офисный центр', location: 'Ереван', type: 'office', solution: 'Фасадные жалюзи', brands: 'WAREMA' },
         { name: 'Частный дом в Аштараке', location: 'Аштарак', type: 'house', solution: 'Роллставни', brands: 'HELLA' },
-        { name: 'Дизайнерский интерьер', location: 'Ереван', type: 'interior', solution: 'Шторные системы', brands: 'Silent Gliss' },
-        { name: 'Фасад бизнес-центра', location: 'Ереван', type: 'facade', solution: 'Текстильные экраны', brands: 'WAREMA' },
+        {
+          name: 'Дизайнерский интерьер',
+          location: 'Ереван',
+          type: 'interior',
+          solution: 'Шторные системы',
+          brands: 'Silent Gliss',
+        },
+        {
+          name: 'Фасад бизнес-центра',
+          location: 'Ереван',
+          type: 'facade',
+          solution: 'Текстильные экраны',
+          brands: 'WAREMA',
+        },
         { name: 'Коттедж у озера Севан', location: 'Севан', type: 'house', solution: 'Перголы', brands: 'WAREMA' },
-        { name: 'Апартаменты класса люкс', location: 'Ереван', type: 'interior', solution: 'Моторизованные шторы', brands: 'Silent Gliss' },
+        {
+          name: 'Апартаменты класса люкс',
+          location: 'Ереван',
+          type: 'interior',
+          solution: 'Моторизованные шторы',
+          brands: 'Silent Gliss',
+        },
       ],
     },
     contacts: {
@@ -209,7 +295,12 @@ export const translations: Record<Language, Record<string, TranslationValue>> = 
         phone: 'Телефон',
         email: 'Email',
         objectType: 'Тип объекта',
-        objectTypes: { house: 'Частный дом', apartment: 'Квартира', commercial: 'Коммерческий объект', other: 'Другое' },
+        objectTypes: {
+          house: 'Частный дом',
+          apartment: 'Квартира',
+          commercial: 'Коммерческий объект',
+          other: 'Другое',
+        },
         city: 'Город / Регион',
         solutionType: 'Тип интересующего решения',
         comment: 'Комментарий',
@@ -222,7 +313,8 @@ export const translations: Record<Language, Record<string, TranslationValue>> = 
       },
     },
     footer: {
-      description: 'RayWerThi — официальный представитель HELLA, WAREMA и Silent Gliss в Армении. Поставка и профессиональная установка солнцезащитных систем по всему Кавказу, включая Грузию.',
+      description:
+        'RayWerThi — официальный представитель HELLA, WAREMA и Silent Gliss в Армении. Поставка и профессиональная установка солнцезащитных систем по всему Кавказу, включая Грузию.',
       ctaTitle: 'Обсудим ваш проект?',
       brandsTitle: 'Бренды',
       contactsTitle: 'Контакты',
@@ -259,7 +351,34 @@ export const translations: Record<Language, Record<string, TranslationValue>> = 
       pause: 'Դադարեցնել սլայդշոուն',
       play: 'Միացնել սլայդշոուն',
       slide: 'Սլայդ',
-      scroll: 'Թերթեք',
+      tilt: 'Լամելների թեքությունը',
+      tiltHint: 'Շարժեք սահիչը՝ լամելները պտտելու համար',
+    },
+    shade: {
+      eyebrow: 'Լույսը՝ ձեր վերահսկողության տակ',
+      title: 'Իջեցրեք վարագույրը',
+      text: 'Silent Gliss հռոմեական վարագույրը մեղմում է արևի լույսը և պաշտպանում կողմնակի հայացքներից։ Քաշեք այն ներքև և տեսեք, թե ինչպես է փոխվում լույսը։',
+      control: 'Վարագույրի դիրքը',
+      raised: 'Բարձրացված',
+      lowered: 'Իջեցված',
+      link: 'Հռոմեական և ռուլոնային վարագույրներ',
+      alt: 'Լոգասենյակ՝ պատուհանին Silent Gliss 2355 հռոմեական վարագույրով',
+    },
+    pergola: {
+      title: 'Տանիք, որը բացվում է արևի առջև',
+      alt: 'Տեռասի վրա պտտվող լամելներով պերգոլայի սխեմա. լամելները բացվում են, և հատակին լույսի շերտեր են ընկնում',
+      note: 'Սխեմատիկ պատկեր։ Կոնֆիգուրացիան ընտրվում է ըստ նախագծի։',
+      link: 'Պերգոլաներ և տանիքներ',
+      stages: [
+        { title: 'Լամելները փակ են', text: 'Ամբողջական ստվեր տեռասի վրա ամենաշոգ ժամերին։' },
+        { title: 'Լամելները թեքված են', text: 'Լույսն անցնում է շերտերով, իսկ անկյունը ընտրում եք դուք։' },
+        { title: 'Լամելները բաց են', text: 'Տեռասի վերևում կրկին երկինքն է, և արևը հասնում է հատակին։' },
+      ],
+      facts: [
+        { value: 'մինչև 4750 × 6330 մմ', label: 'առավելագույն չափը' },
+        { value: 'Հեռակառավարում', label: 'ռադիո կամ խելացի կառավարում' },
+        { value: 'LED և ջեռուցում', label: 'ըստ ցանկության' },
+      ],
     },
     stats: {
       label: 'RayWerThi-ն թվերով',
@@ -304,9 +423,11 @@ export const translations: Record<Language, Record<string, TranslationValue>> = 
       backToSolutions: 'Բոլոր լուծումները',
       officialSite: 'Բրենդի պաշտոնական կայքը',
       rangeTitle: 'Ապրանքային տեսականի',
-      rangeSubtitle: 'Ստորև՝ հիմնական կատեգորիաներն ու մոդելները, որոնք մենք մատակարարում և տեղադրում ենք։ Ճշգրիտ կոնֆիգուրացիան, գործվածքներն ու գույները կընտրենք անհատապես՝ ձեր նախագծի համար։',
+      rangeSubtitle:
+        'Ստորև՝ հիմնական կատեգորիաներն ու մոդելները, որոնք մենք մատակարարում և տեղադրում ենք։ Ճշգրիտ կոնֆիգուրացիան, գործվածքներն ու գույները կընտրենք անհատապես՝ ձեր նախագծի համար։',
       ctaTitle: 'Ընտրե՞լ եք լուծումը։ Կկազմակերպենք չափագրում',
-      ctaSubtitle: 'Պատմեք, թե որ արտադրանքն է հետաքրքրել ձեզ, մենք կառաջարկենք օպտիմալ կոնֆիգուրացիա և կհաշվարկենք արժեքը։',
+      ctaSubtitle:
+        'Պատմեք, թե որ արտադրանքն է հետաքրքրել ձեզ, մենք կառաջարկենք օպտիմալ կոնֆիգուրացիա և կհաշվարկենք արժեքը։',
       ctaButton: 'Թողնել հայտ',
       otherBrands: 'Այլ բրենդներ',
       sourceLink: 'Մանրամասն՝ բրենդի կայքում',
@@ -328,15 +449,13 @@ export const translations: Record<Language, Record<string, TranslationValue>> = 
       eyebrow: 'Գործընթաց',
       title: 'Ինչպես ենք մենք աշխատում',
       step1title: 'Խորհրդատվություն',
-      step1desc:
-        'Նախնական լուծման ընտրություն՝ առցանց, հեռախոսով կամ այցով ձեր օբյեկտ։',
+      step1desc: 'Նախնական լուծման ընտրություն՝ առցանց, հեռախոսով կամ այցով ձեր օբյեկտ։',
       step2title: 'Չափագրում',
       step2desc: 'Մեր մասնագետների կողմից ճշգրիտ չափագրում օբյեկտում։',
       step3title: 'Մատակարարում',
       step3desc: 'Պատրաստ համակարգերի պատվեր և մատակարարում արտադրողից։',
       step4title: 'Մոնտաժ',
-      step4desc:
-        'Պրոֆեսիոնալ մոնտաժ և սերվիսային սպասարկում ամբողջ Կովկասի տարածքում, ներառյալ Հայաստան և Վրաստան։',
+      step4desc: 'Պրոֆեսիոնալ մոնտաժ և սերվիսային սպասարկում ամբողջ Կովկասի տարածքում, ներառյալ Հայաստան և Վրաստան։',
     },
     advantages: {
       eyebrow: 'Ինչու RayWerThi',
@@ -353,7 +472,8 @@ export const translations: Record<Language, Record<string, TranslationValue>> = 
     portfolioPreview: {
       eyebrow: 'Ոգեշնչում',
       title: 'Ինչպես է դա երևում իրական կյանքում',
-      subtitle: 'HELLA, WAREMA և Silent Gliss համակարգերը ինտերիերներում և ճակատներին։ Մեր օբյեկտների լուսանկարները շուտով կհայտնվեն այստեղ։',
+      subtitle:
+        'HELLA, WAREMA և Silent Gliss համակարգերը ինտերիերներում և ճակատներին։ Մեր օբյեկտների լուսանկարները շուտով կհայտնվեն այստեղ։',
       viewAll: 'Դիտել բոլոր նախագծերը',
       photoCredit: 'Արտադրողի լուսանկար',
     },
@@ -362,8 +482,7 @@ export const translations: Record<Language, Record<string, TranslationValue>> = 
       title: 'Պատրա՞ստ եք քննարկել ձեր նախագիծը',
       orCall: 'Կամ զանգահարեք',
       messengers: 'Ավելի հարմա՞ր է մեսենջերով',
-      subtitle:
-        'Պատմեք ձեր օբյեկտի մասին, և մենք կառաջարկենք լավագույն արևապաշտպան լուծումը։',
+      subtitle: 'Պատմեք ձեր օբյեկտի մասին, և մենք կառաջարկենք լավագույն արևապաշտպան լուծումը։',
       cta: 'Ուղարկել հայտ',
       form: {
         name: 'Անուն',
@@ -382,8 +501,7 @@ export const translations: Record<Language, Record<string, TranslationValue>> = 
       eyebrow: 'Կատալոգ',
       brandsEyebrow: 'Ըստ բրենդների',
       title: 'Լուծումներ',
-      subtitle:
-        'Մեր բոլոր առաջարկները՝ հստակ կառուցվածքով ըստ լուծման տեսակների',
+      subtitle: 'Մեր բոլոր առաջարկները՝ հստակ կառուցվածքով ըստ լուծման տեսակների',
       learnMore: 'Տեսնել մոդելները',
       catalogTitle: 'Ամբողջական կատալոգ',
       catalogDesc:
@@ -396,7 +514,8 @@ export const translations: Record<Language, Record<string, TranslationValue>> = 
       subtitle: 'Լրիվ աշխատանքային շրջան՝ ընտրությունից մինչև սերվիս',
       step: 'Փուլ',
       warrantyTitle: 'Երաշխիք՝ 6 ամսից մինչև 2 տարի',
-      warrantyText: 'Երաշխիքի ժամկետը կախված է արտադրանքից։ Դրա ավարտից հետո մենք շարունակում ենք սպասարկել ձեր համակարգերը՝ կարգավորում, վերանորոգում և պահեստամասերի փոխարինում։',
+      warrantyText:
+        'Երաշխիքի ժամկետը կախված է արտադրանքից։ Դրա ավարտից հետո մենք շարունակում ենք սպասարկել ձեր համակարգերը՝ կարգավորում, վերանորոգում և պահեստամասերի փոխարինում։',
       items: {
         selection: {
           title: 'Լուծման ընտրություն',
@@ -427,23 +546,19 @@ export const translations: Record<Language, Record<string, TranslationValue>> = 
       partnersTitle: 'Մեր գործընկերները',
       whoWeAre: {
         title: 'Ով ենք մենք',
-        text:
-          'RayWerThi-ն 2000-ականների սկզբից գործում է Կովկասի արևապաշտպան համակարգերի շուկայում և իրականացրել է ավելի քան 350 օբյեկտ՝ մասնավոր տներից և բնակարաններից մինչև գրասենյակներ և կոմերցիոն շենքեր։ Մեր փորձը, համագործակցությունը առաջատար եվրոպական արտադրողների հետ և որակյալ մոնտաժող թիմը մեզ թույլ են տալիս իրականացնել ցանկացած բարդության նախագծեր, այդ թվում՝ Վրաստանում։',
+        text: 'RayWerThi-ն 2000-ականների սկզբից գործում է Կովկասի արևապաշտպան համակարգերի շուկայում և իրականացրել է ավելի քան 350 օբյեկտ՝ մասնավոր տներից և բնակարաններից մինչև գրասենյակներ և կոմերցիոն շենքեր։ Մեր փորձը, համագործակցությունը առաջատար եվրոպական արտադրողների հետ և որակյալ մոնտաժող թիմը մեզ թույլ են տալիս իրականացնել ցանկացած բարդության նախագծեր, այդ թվում՝ Վրաստանում։',
       },
       partnership: {
         title: 'Պաշտոնական ներկայացուցչություն',
-        text:
-          'RayWerThi-ն HELLA, WAREMA և Silent Gliss բրենդների պաշտոնական ներկայացուցիչն է Հայաստանում և աշխատում է ամբողջ Կովկասի տարածքում։ Մենք աշխատում ենք անմիջապես արտադրողների հետ, ինչն ապահովում է ապրանքի իսկությունը, արդիական տեխնիկական լուծումները և շահավետ պայմաններ մեր հաճախորդների համար, ներառյալ Վրաստանում իրականացված հաջող նախագծերը։',
+        text: 'RayWerThi-ն HELLA, WAREMA և Silent Gliss բրենդների պաշտոնական ներկայացուցիչն է Հայաստանում և աշխատում է ամբողջ Կովկասի տարածքում։ Մենք աշխատում ենք անմիջապես արտադրողների հետ, ինչն ապահովում է ապրանքի իսկությունը, արդիական տեխնիկական լուծումները և շահավետ պայմաններ մեր հաճախորդների համար, ներառյալ Վրաստանում իրականացված հաջող նախագծերը։',
       },
       geography: {
         title: 'Աշխարհագրություն',
-        text:
-          'Աշխատում ենք ամբողջ Կովկասի տարածքում՝ Հայաստան, Վրաստան և տարածաշրջանի այլ երկրներ։ Իրականացնում ենք լուծումներ ինչպես փոքր մասնավոր տների, այնպես էլ խոշոր օբյեկտների համար։',
+        text: 'Աշխատում ենք ամբողջ Կովկասի տարածքում՝ Հայաստան, Վրաստան և տարածաշրջանի այլ երկրներ։ Իրականացնում ենք լուծումներ ինչպես փոքր մասնավոր տների, այնպես էլ խոշոր օբյեկտների համար։',
       },
       values: {
         title: 'Մեր արժեքները',
-        text:
-          'Մեր առաքելությունն է տրամադրել անզիջում որակի արևապաշտպան տեխնիկա, որը լուծում է ամենաբարդ ինտերիերային մարտահրավերները։ Մենք ստեղծում ենք հարմարավետության պրեմիում մշակույթ՝ ապահովելով անհատական մոտեցում, անթերի սպասարկում և երաշխիք յուրաքանչյուր համակարգի համար՝ լուծումներ, որոնք համապատասխանում են Ձեր տեսլականին և ծառայում են երկար տարիներ։',
+        text: 'Մեր առաքելությունն է տրամադրել անզիջում որակի արևապաշտպան տեխնիկա, որը լուծում է ամենաբարդ ինտերիերային մարտահրավերները։ Մենք ստեղծում ենք հարմարավետության պրեմիում մշակույթ՝ ապահովելով անհատական մոտեցում, անթերի սպասարկում և երաշխիք յուրաքանչյուր համակարգի համար՝ լուծումներ, որոնք համապատասխանում են Ձեր տեսլականին և ծառայում են երկար տարիներ։',
       },
     },
     portfolio: {
@@ -460,14 +575,50 @@ export const translations: Record<Language, Record<string, TranslationValue>> = 
         interior: 'Ինտերիեր',
       },
       projects: [
-        { name: 'Վիլլա Ծաղկաձորում', location: 'Ծաղկաձոր', type: 'house', solution: 'Արտաքին ջալյուզիներ', brands: 'HELLA' },
+        {
+          name: 'Վիլլա Ծաղկաձորում',
+          location: 'Ծաղկաձոր',
+          type: 'house',
+          solution: 'Արտաքին ջալյուզիներ',
+          brands: 'HELLA',
+        },
         { name: 'Ռեստորանի տեռասա', location: 'Երևան', type: 'terrace', solution: 'Մարկիզ', brands: 'WAREMA' },
-        { name: 'Գրասենյակային կենտրոն', location: 'Երևան', type: 'office', solution: 'Ֆասադային ջալյուզիներ', brands: 'WAREMA' },
-        { name: 'Մասնավոր տուն Աշտարակում', location: 'Աշտարակ', type: 'house', solution: 'Ռոլշտորներ', brands: 'HELLA' },
-        { name: 'Դիզայներական ինտերիեր', location: 'Երևան', type: 'interior', solution: 'Վարագույրների համակարգեր', brands: 'Silent Gliss' },
-        { name: 'Բիզնես կենտրոնի ֆասադ', location: 'Երևան', type: 'facade', solution: 'Տեքստիլ էկրաններ', brands: 'WAREMA' },
+        {
+          name: 'Գրասենյակային կենտրոն',
+          location: 'Երևան',
+          type: 'office',
+          solution: 'Ֆասադային ջալյուզիներ',
+          brands: 'WAREMA',
+        },
+        {
+          name: 'Մասնավոր տուն Աշտարակում',
+          location: 'Աշտարակ',
+          type: 'house',
+          solution: 'Ռոլշտորներ',
+          brands: 'HELLA',
+        },
+        {
+          name: 'Դիզայներական ինտերիեր',
+          location: 'Երևան',
+          type: 'interior',
+          solution: 'Վարագույրների համակարգեր',
+          brands: 'Silent Gliss',
+        },
+        {
+          name: 'Բիզնես կենտրոնի ֆասադ',
+          location: 'Երևան',
+          type: 'facade',
+          solution: 'Տեքստիլ էկրաններ',
+          brands: 'WAREMA',
+        },
         { name: 'Առանձնատուն Սեվանի մոտ', location: 'Սեվան', type: 'house', solution: 'Պերգոլաներ', brands: 'WAREMA' },
-        { name: 'Լյուքս ապարտամենտներ', location: 'Երևան', type: 'interior', solution: 'Մոտորիզացված վարագույններ', brands: 'Silent Gliss' },
+        {
+          name: 'Լյուքս ապարտամենտներ',
+          location: 'Երևան',
+          type: 'interior',
+          solution: 'Մոտորիզացված վարագույններ',
+          brands: 'Silent Gliss',
+        },
       ],
     },
     contacts: {
@@ -502,10 +653,8 @@ export const translations: Record<Language, Record<string, TranslationValue>> = 
         successTitle: 'Հայտն ուղարկված է',
         errorTitle: 'Չհաջողվեց ուղարկել',
         submit: 'Ուղարկել հայտը',
-        success:
-          'Ձեր հայտը հաջողությամբ ուղարկվել է։ Մոտ ժամանակում մենք կապ կհաստատենք ձեզ հետ։',
-        error:
-          'Ուղարկման ընթացքում տեղի ունեցավ սխալ։ Խնդրում ենք փորձել կրկին։',
+        success: 'Ձեր հայտը հաջողությամբ ուղարկվել է։ Մոտ ժամանակում մենք կապ կհաստատենք ձեզ հետ։',
+        error: 'Ուղարկման ընթացքում տեղի ունեցավ սխալ։ Խնդրում ենք փորձել կրկին։',
       },
     },
     footer: {
@@ -515,8 +664,7 @@ export const translations: Record<Language, Record<string, TranslationValue>> = 
       brandsTitle: 'Բրենդներ',
       contactsTitle: 'Կոնտակտներ',
       linksTitle: 'Նավիգացիա',
-      copyright:
-        '© 2026 RayWerThi. Բոլոր իրավունքները պաշտպանված են։',
+      copyright: '© 2026 RayWerThi. Բոլոր իրավունքները պաշտպանված են։',
     },
     mobileBar: { call: 'Զանգել', whatsapp: 'WhatsApp', measure: 'Չափագրում' },
     notFound: {
@@ -541,14 +689,42 @@ export const translations: Record<Language, Record<string, TranslationValue>> = 
     hero: {
       eyebrow: 'Official partner of HELLA · WAREMA · Silent Gliss',
       title: 'Premium Sun Protection Systems in the Caucasus',
-      subtitle: 'Selection, measurement, delivery and installation of sun protection and curtain systems — in Armenia, Georgia and across the Caucasus.',
+      subtitle:
+        'Selection, measurement, delivery and installation of sun protection and curtain systems — in Armenia, Georgia and across the Caucasus.',
       cta: 'Find a Solution',
       ctaSecondary: 'Contact Us',
       pictured: 'Pictured',
       pause: 'Pause slideshow',
       play: 'Play slideshow',
       slide: 'Slide',
-      scroll: 'Scroll',
+      tilt: 'Slat tilt',
+      tiltHint: 'Move the slider to tilt the slats',
+    },
+    shade: {
+      eyebrow: 'Light under control',
+      title: 'Lower the blind',
+      text: 'A Silent Gliss Roman blind softens the sun and keeps the room private. Pull it down and watch the light change.',
+      control: 'Blind position',
+      raised: 'Raised',
+      lowered: 'Lowered',
+      link: 'Roman and roller blinds',
+      alt: 'Bathroom with a Silent Gliss 2355 Roman blind at the window',
+    },
+    pergola: {
+      title: 'A roof that opens to the sun',
+      alt: 'Drawing of a louvred pergola over a terrace: the slats open and bands of light fall on the floor',
+      note: 'Schematic drawing. The configuration is tailored to your project.',
+      link: 'Pergolas and roofs',
+      stages: [
+        { title: 'Slats closed', text: 'Full shade over the terrace in the hottest hours.' },
+        { title: 'Slats tilted', text: 'Light comes through in bands, at the angle you choose.' },
+        { title: 'Slats open', text: 'Open sky above the terrace, with sun reaching the floor.' },
+      ],
+      facts: [
+        { value: 'up to 4750 × 6330 mm', label: 'maximum size' },
+        { value: 'Remote or smartphone', label: 'radio or smart control' },
+        { value: 'LED and heating', label: 'optional' },
+      ],
     },
     stats: {
       label: 'RayWerThi in numbers',
@@ -579,9 +755,12 @@ export const translations: Record<Language, Record<string, TranslationValue>> = 
       eyebrow: 'Official partnership',
       title: 'Brands We Work With',
       origin: { hella: 'Austria', warema: 'Germany', silentgliss: 'Switzerland' },
-      hella: 'European manufacturer of sun and weather protection systems: blinds, roller shutters, awnings, facade systems and smart controls.',
-      warema: 'Solutions for facades, windows and open spaces: exterior blinds, textile screens, roller shutters, awnings, pergolas, sun sails and control systems.',
-      silentgliss: 'Premium interior curtain tracks, curtains, roller blinds and other textile solutions for interior design.',
+      hella:
+        'European manufacturer of sun and weather protection systems: blinds, roller shutters, awnings, facade systems and smart controls.',
+      warema:
+        'Solutions for facades, windows and open spaces: exterior blinds, textile screens, roller shutters, awnings, pergolas, sun sails and control systems.',
+      silentgliss:
+        'Premium interior curtain tracks, curtains, roller blinds and other textile solutions for interior design.',
       visitSite: 'Visit Official Website',
       viewCatalog: 'Product Catalog',
     },
@@ -589,12 +768,14 @@ export const translations: Record<Language, Record<string, TranslationValue>> = 
       backToSolutions: 'All Solutions',
       officialSite: "Brand's Official Website",
       rangeTitle: 'Product Range',
-      rangeSubtitle: 'Below are the main categories and models we supply and install. We\'ll tailor the exact configuration, fabrics and colours to your project.',
-      ctaTitle: 'Found what you need? Let\'s schedule a measurement',
-      ctaSubtitle: 'Tell us which products caught your interest — we\'ll suggest the optimal configuration and calculate the cost.',
+      rangeSubtitle:
+        "Below are the main categories and models we supply and install. We'll tailor the exact configuration, fabrics and colours to your project.",
+      ctaTitle: "Found what you need? Let's schedule a measurement",
+      ctaSubtitle:
+        "Tell us which products caught your interest — we'll suggest the optimal configuration and calculate the cost.",
       ctaButton: 'Send a Request',
       otherBrands: 'Other Brands',
-      sourceLink: 'More on the brand\'s website',
+      sourceLink: "More on the brand's website",
       quote: 'Get a quote',
       allSpecs: 'All specs',
       lessSpecs: 'Show less',
@@ -636,7 +817,8 @@ export const translations: Record<Language, Record<string, TranslationValue>> = 
     portfolioPreview: {
       eyebrow: 'Inspiration',
       title: 'How it looks in real life',
-      subtitle: 'HELLA, WAREMA and Silent Gliss systems in interiors and on façades. Photos of our own projects are coming soon.',
+      subtitle:
+        'HELLA, WAREMA and Silent Gliss systems in interiors and on façades. Photos of our own projects are coming soon.',
       viewAll: 'View All Projects',
       photoCredit: 'Manufacturer photo',
     },
@@ -667,7 +849,7 @@ export const translations: Record<Language, Record<string, TranslationValue>> = 
       subtitle: 'Everything we offer — organized by solution type',
       learnMore: 'View Models',
       catalogTitle: 'Full Product Catalog',
-      catalogDesc: 'Explore each brand\'s categories and models on our site — photos, descriptions and specifications.',
+      catalogDesc: "Explore each brand's categories and models on our site — photos, descriptions and specifications.",
       visitCatalog: 'View Catalog',
     },
     services: {
@@ -676,13 +858,29 @@ export const translations: Record<Language, Record<string, TranslationValue>> = 
       subtitle: 'Full cycle of work — from selection to service',
       step: 'Step',
       warrantyTitle: 'Warranty from 6 months to 2 years',
-      warrantyText: 'The warranty period depends on the product. After it ends we keep servicing your systems: adjustment, repair and component replacement.',
+      warrantyText:
+        'The warranty period depends on the product. After it ends we keep servicing your systems: adjustment, repair and component replacement.',
       items: {
-        selection: { title: 'Solution Selection', desc: 'Consultation considering architecture, light incidence angle and your requirements. We\'ll help you choose the optimal type of sun protection and brand specifically for your project.' },
-        measurement: { title: 'Professional On-Site Visit & Measurements', desc: 'Our specialists visit properties across the Caucasus, including Armenia and Georgia, for precise measurements and assessment of installation conditions.' },
-        delivery: { title: 'Delivery & Logistics', desc: 'We order systems directly from manufacturers — HELLA, WAREMA and Silent Gliss. We ensure reliable delivery to the project site in any region of the Caucasus, including Georgia.' },
-        installation: { title: 'Installation & Commissioning', desc: 'Professional installation by certified specialists. Setup of automation, sensors and smart home integration when needed.' },
-        support: { title: 'Service & Support', desc: 'Warranty and post-warranty maintenance. Adjustment, repair and component replacement. Always available for our clients.' },
+        selection: {
+          title: 'Solution Selection',
+          desc: "Consultation considering architecture, light incidence angle and your requirements. We'll help you choose the optimal type of sun protection and brand specifically for your project.",
+        },
+        measurement: {
+          title: 'Professional On-Site Visit & Measurements',
+          desc: 'Our specialists visit properties across the Caucasus, including Armenia and Georgia, for precise measurements and assessment of installation conditions.',
+        },
+        delivery: {
+          title: 'Delivery & Logistics',
+          desc: 'We order systems directly from manufacturers — HELLA, WAREMA and Silent Gliss. We ensure reliable delivery to the project site in any region of the Caucasus, including Georgia.',
+        },
+        installation: {
+          title: 'Installation & Commissioning',
+          desc: 'Professional installation by certified specialists. Setup of automation, sensors and smart home integration when needed.',
+        },
+        support: {
+          title: 'Service & Support',
+          desc: 'Warranty and post-warranty maintenance. Adjustment, repair and component replacement. Always available for our clients.',
+        },
       },
     },
     about: {
@@ -690,10 +888,22 @@ export const translations: Record<Language, Record<string, TranslationValue>> = 
       title: 'About Us',
       lede: 'For more than 20 years we have been creating the comfort of light and shade in homes, apartments and offices across the Caucasus — with 350+ completed objects.',
       partnersTitle: 'Our partners',
-      whoWeAre: { title: 'Who We Are', text: 'RayWerThi has been working in the Caucasus sun-protection market since the early 2000s and has completed more than 350 objects — from private homes and apartments to offices and commercial buildings. Official partnerships with leading European manufacturers and a team of qualified installers let us take on projects of any complexity, including in Georgia.' },
-      partnership: { title: 'Official Representation', text: 'RayWerThi is the official representative of HELLA, WAREMA and Silent Gliss in Armenia and operates across the Caucasus. We work directly with manufacturers, guaranteeing product authenticity, up-to-date technical solutions and competitive terms, including successful projects in Georgia.' },
-      geography: { title: 'Geography', text: 'We work across the Caucasus: Armenia, Georgia and other countries in the region. We implement solutions for small private homes and large-scale projects alike.' },
-      values: { title: 'Our Values', text: 'Our mission is to provide uncompromising quality sun protection technology that solves the most complex interior challenges. We create a premium culture of comfort, ensuring an individual approach, impeccable service and a warranty on every system — solutions that match your vision and serve for many years.' },
+      whoWeAre: {
+        title: 'Who We Are',
+        text: 'RayWerThi has been working in the Caucasus sun-protection market since the early 2000s and has completed more than 350 objects — from private homes and apartments to offices and commercial buildings. Official partnerships with leading European manufacturers and a team of qualified installers let us take on projects of any complexity, including in Georgia.',
+      },
+      partnership: {
+        title: 'Official Representation',
+        text: 'RayWerThi is the official representative of HELLA, WAREMA and Silent Gliss in Armenia and operates across the Caucasus. We work directly with manufacturers, guaranteeing product authenticity, up-to-date technical solutions and competitive terms, including successful projects in Georgia.',
+      },
+      geography: {
+        title: 'Geography',
+        text: 'We work across the Caucasus: Armenia, Georgia and other countries in the region. We implement solutions for small private homes and large-scale projects alike.',
+      },
+      values: {
+        title: 'Our Values',
+        text: 'Our mission is to provide uncompromising quality sun protection technology that solves the most complex interior challenges. We create a premium culture of comfort, ensuring an individual approach, impeccable service and a warranty on every system — solutions that match your vision and serve for many years.',
+      },
     },
     portfolio: {
       eyebrow: 'Projects',
@@ -703,14 +913,44 @@ export const translations: Record<Language, Record<string, TranslationValue>> = 
       filterAll: 'All',
       filters: { house: 'Private Home', terrace: 'Terrace', office: 'Office', facade: 'Facade', interior: 'Interior' },
       projects: [
-        { name: 'Villa in Tsakhkadzor', location: 'Tsakhkadzor', type: 'house', solution: 'Exterior Blinds', brands: 'HELLA' },
+        {
+          name: 'Villa in Tsakhkadzor',
+          location: 'Tsakhkadzor',
+          type: 'house',
+          solution: 'Exterior Blinds',
+          brands: 'HELLA',
+        },
         { name: 'Restaurant Terrace', location: 'Yerevan', type: 'terrace', solution: 'Awning', brands: 'WAREMA' },
         { name: 'Office Center', location: 'Yerevan', type: 'office', solution: 'Facade Blinds', brands: 'WAREMA' },
-        { name: 'Private Home in Ashtarak', location: 'Ashtarak', type: 'house', solution: 'Roller Shutters', brands: 'HELLA' },
-        { name: 'Designer Interior', location: 'Yerevan', type: 'interior', solution: 'Curtain Systems', brands: 'Silent Gliss' },
-        { name: 'Business Center Facade', location: 'Yerevan', type: 'facade', solution: 'Textile Screens', brands: 'WAREMA' },
+        {
+          name: 'Private Home in Ashtarak',
+          location: 'Ashtarak',
+          type: 'house',
+          solution: 'Roller Shutters',
+          brands: 'HELLA',
+        },
+        {
+          name: 'Designer Interior',
+          location: 'Yerevan',
+          type: 'interior',
+          solution: 'Curtain Systems',
+          brands: 'Silent Gliss',
+        },
+        {
+          name: 'Business Center Facade',
+          location: 'Yerevan',
+          type: 'facade',
+          solution: 'Textile Screens',
+          brands: 'WAREMA',
+        },
         { name: 'Lake Sevan Cottage', location: 'Sevan', type: 'house', solution: 'Pergolas', brands: 'WAREMA' },
-        { name: 'Luxury Apartments', location: 'Yerevan', type: 'interior', solution: 'Motorized Curtains', brands: 'Silent Gliss' },
+        {
+          name: 'Luxury Apartments',
+          location: 'Yerevan',
+          type: 'interior',
+          solution: 'Motorized Curtains',
+          brands: 'Silent Gliss',
+        },
       ],
     },
     contacts: {
@@ -745,7 +985,8 @@ export const translations: Record<Language, Record<string, TranslationValue>> = 
       },
     },
     footer: {
-      description: 'RayWerThi — official representative of HELLA, WAREMA and Silent Gliss in Armenia. Supply and professional installation of sun protection systems across the Caucasus, including Georgia.',
+      description:
+        'RayWerThi — official representative of HELLA, WAREMA and Silent Gliss in Armenia. Supply and professional installation of sun protection systems across the Caucasus, including Georgia.',
       ctaTitle: 'Shall we discuss your project?',
       brandsTitle: 'Brands',
       contactsTitle: 'Contacts',

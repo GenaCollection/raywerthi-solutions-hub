@@ -36,17 +36,29 @@ const FlagshipsSection: React.FC = () => {
   };
 
   return (
-    <section className="section-padding overflow-hidden bg-sand">
+    <section className="section-padding overflow-hidden">
       <div className="container-site">
         <SectionHeading
           eyebrow={t('flagships.eyebrow')}
           title={t('flagships.title')}
           action={
             <div className="hidden gap-2 md:flex">
-              <button type="button" onClick={() => scrollByCard(-1)} disabled={edges.start} aria-label={t('flagships.prev')} className={arrowButton}>
+              <button
+                type="button"
+                onClick={() => scrollByCard(-1)}
+                disabled={edges.start}
+                aria-label={t('flagships.prev')}
+                className={arrowButton}
+              >
                 <ArrowLeft size={18} strokeWidth={1.5} />
               </button>
-              <button type="button" onClick={() => scrollByCard(1)} disabled={edges.end} aria-label={t('flagships.next')} className={arrowButton}>
+              <button
+                type="button"
+                onClick={() => scrollByCard(1)}
+                disabled={edges.end}
+                aria-label={t('flagships.next')}
+                className={arrowButton}
+              >
                 <ArrowRight size={18} strokeWidth={1.5} />
               </button>
             </div>
@@ -62,14 +74,16 @@ const FlagshipsSection: React.FC = () => {
             <li key={item.name} className="w-[82%] shrink-0 snap-start sm:w-[45%] lg:w-[calc((100%-3rem)/3)]">
               <Reveal delay={i * 100}>
                 <Link to={`/solutions/category/${item.categorySlug}`} className="group block">
-                  <div className="relative aspect-[4/5] overflow-hidden rounded-sm bg-background">
+                  <div className="relative aspect-[4/5] overflow-hidden rounded-sm bg-sand">
                     <ProductImage
                       src={item.image}
                       alt={`${item.brand} ${item.name}`}
                       className="transition-transform [transition-duration:1200ms] ease-out-expo group-hover:scale-[1.04]"
                     />
                   </div>
-                  <p className="mt-5 text-[0.6875rem] font-medium uppercase tracking-[0.2em] text-muted-foreground">{item.brand}</p>
+                  <p className="mt-5 text-[0.6875rem] font-medium uppercase tracking-[0.2em] text-muted-foreground">
+                    {item.brand}
+                  </p>
                   <h3 className="mt-2 font-display text-3xl text-foreground">{item.name}</h3>
                   <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{item.tagline[lang]}</p>
                   <span className="link-arrow mt-4 text-primary">

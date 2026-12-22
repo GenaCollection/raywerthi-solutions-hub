@@ -4,8 +4,7 @@ import { Menu, Phone, X } from 'lucide-react';
 import { useLanguage } from '@/i18n/LanguageContext';
 import type { Language } from '@/i18n/translations';
 import { cn } from '@/lib/utils';
-import logoMark from '@/assets/raywerthi-mark.png';
-import logoLight from '@/assets/raywerthi-mark-light.png';
+import Logo from './Logo';
 
 const languages: { code: Language; label: string }[] = [
   { code: 'ru', label: 'RU' },
@@ -80,7 +79,7 @@ const Header: React.FC<HeaderProps> = ({ overlay = false }) => {
         />
         <div className="container-site relative flex h-16 items-center justify-between gap-6 md:h-20">
           <Link to="/" aria-label="RayWerThi — Intelligent Shading Systems" className="shrink-0">
-            <img src={transparent ? logoLight : logoMark} alt="RayWerThi" className="h-10 w-auto md:h-12" />
+            <Logo tone={transparent ? 'light' : 'dark'} className="h-10 md:h-12" />
           </Link>
 
           <nav className="hidden items-center gap-6 lg:flex xl:gap-8">
